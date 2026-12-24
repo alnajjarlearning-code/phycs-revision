@@ -152,7 +152,19 @@ footer b{color:#fff;font-size:24px}
 
 const NOTES={"1": ["a-01", "a-02"], "2": ["a-03", "a-04", "a-05", "a-06", "a-07", "a-08", "a-09", "a-10"], "3": ["a-11", "a-12", "a-13", "a-14", "a-15"], "4": ["d-1", "d-2", "d-3", "d-4", "d-5", "d-6", "d-7"], "5": ["e-1", "e-2", "e-3", "e-4", "f-1", "f-2", "f-3"], "6": ["g-01", "g-02", "g-03", "g-04", "g-05", "g-06", "g-07", "g-08"], "7": ["g-09", "g-10", "g-11", "g-12", "g-13"], "8": ["ch8n-1", "ch8n-2", "ch8n-3", "ch8n-4", "ch8n-5"], "9": ["g-19", "g-20", "g-21", "g-22"], "10": ["g-23", "g-24", "g-25", "g-26", "g-27", "g-28"], "22": ["h-02", "h-04", "h-05", "h-06", "h-07", "h-20"]};
 const L='abcde';
-const T=s=>String(s).replace(/\s?[x×]\s?10\^(-?\d+)/g,' × 10<sup>$1</sup>').replace(/10\^(-?\d+)/g,'10<sup>$1</sup>').replace(/\[\[(.+?)\]\]/g,'<bdi dir="ltr">$1</bdi>');
+const AR=/[\u0600-\u06FF]/;
+/* keep each formula inside an Arabic sentence reading left-to-right */
+function iso(s){
+ if(!AR.test(s))return s;
+ return s.split(/(<[^>]*>|\[\[.+?\]\])/).map((part,i)=>i%2?part:part.replace(/[^\u0600-\u06FF\u2190-\u21FF:\u060C\u061B]+/g,run=>{
+  let [,pre,core,post]=run.match(/^([\s.]*)([\s\S]*?)([\s.,✓]*)$/);
+  const count=c=>core.split(c).length-1;
+  while(core.startsWith('(')&&count('(')>count(')')){pre+='(';core=core.slice(1)}
+  while(core.endsWith(')')&&count(')')>count('(')){post=')'+post;core=core.slice(0,-1)}
+  if(!/[=\/×÷²³√^_+−<>≈]/.test(core)||!/[A-Za-z0-9\u0370-\u03FF]/.test(core))return run;
+  return `${pre}<bdi dir="ltr">${core}</bdi>${post}`})).join('')
+}
+const T=s=>iso(String(s)).replace(/\s?[x×]\s?10\^(-?\d+)/g,' × 10<sup>$1</sup>').replace(/10\^(-?\d+)/g,'10<sup>$1</sup>').replace(/\[\[(.+?)\]\]/g,'<bdi dir="ltr">$1</bdi>').replace(/([A-Za-z\u0370-\u03FF|])_([A-Za-z0-9]+)/g,'$1<sub>$2</sub>');
 function Q(q,o,a,s,why,x){return Object.assign({q,o,a,s,why},x||{})}
 /* Chapter 10 - Rotational motion (based on ALNAJJAR rules, ch.10 pages) */
 const CH10_LAWS=[
@@ -1434,7 +1446,7 @@ function stats(c){let n=0,d=0,ok=0;c.qs.forEach((q,i)=>{const v=S[key(c,i)];if(i
 function hero(){let d=0,ok=0,all=0;CH.forEach(c=>{const s=stats(c);d+=s.d;ok+=s.ok;all+=s.all});$('#stTot').textContent=all;$('#stDone').textContent=d;$('#stOk').textContent=ok;
  const tile=c=>{const s=stats(c);return`<button class="tile${c.ex?' ex':''}${cur===c.id?' on':''}" data-c="${c.id}"><span class="z">${c.z}</span><span class="sy">${c.sy}</span>${badge(c.only)}<span class="nm">${c.ar}<span class="pr"><i style="width:${s.n?s.d/s.n*100:0}%"></i></span></span></button>`};
  $('#tiles').innerHTML='<div class="th">١. مراجعة الشباتر</div>'+CH.filter(c=>c.g==='r').map(tile).join('')+'<div class="th">٢. الامتحانات السابقة</div>'+CH.filter(c=>c.g==='x').map(tile).join('')+`<button class="tile all" data-c="reset"><span class="z">↺</span><span class="sy">0</span><span class="nm">صفّر كل إجاباتي</span></button>`}
-const steps=a=>a.map(l=>l[0]==='$'?`<div class="m">${T(l.slice(1))}</div>`:`<p dir="rtl" class="rp">${T(l)}</p>`).join('');
+const steps=a=>a.map(l=>l[0]==='$'?(AR.test(l)?`<div class="m" dir="rtl">${T(l.slice(1))}</div>`:`<div class="m">${T(l.slice(1).replace(/←/g,'→'))}</div>`):`<p dir="rtl" class="rp">${T(l)}</p>`).join('');
 function solHTML(q,v){
  let h='';
  if(isMC(q)){
