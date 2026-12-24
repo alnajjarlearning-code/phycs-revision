@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revision Phycs 101 -111</title>
+<meta name="claude:search" content="An interactive revision site for first-year university physics (PHYCS 101 and 111) in Bahraini Arabic with English physics terms: chapter law summaries for chapters 1 to 10 and 22, then past final exams from 2016 to 2025 as multiple-choice questions with worked steps and an explanation for every option. Beige and dark green, right-to-left.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#E9D4B6;--ink:#1F4A32;--mut:#4d6a57;--card:#F6EEE0;--card2:#FBF6EC;--line:#D4B88E;--gold:#9C6F1E;--g:#1F4A32;--be:#E9D4B6;--no:#A33A2B;--nob:#F6DCD5;--ok:#1F4A32;--okb:#D5E6D9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 Rubik,Tahoma,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0 0 .4em;font-weight:800;color:var(--ink)}
+h1{font-size:clamp(36px,6vw,56px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px;font-weight:700}
+p{margin:.3em 0 .8em}
+sub,sup{font-size:.72em;line-height:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.lt,bdi[dir=ltr]{direction:ltr;unicode-bidi:isolate}
+.lt{text-align:left}
+.hero .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:860px){.hero .grid{grid-template-columns:minmax(0,1fr)}}
+.brand{font-weight:700;color:var(--gold);font-size:18px;margin-bottom:10px}
+.lead{font-size:19px;max-width:34em}
+.stat{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
+.stat b{display:block;font-size:40px;line-height:1;font-weight:800}
+.stat span{color:var(--mut);font-size:15px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;direction:ltr}
+@media(max-width:520px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile{position:relative;aspect-ratio:1/1.05;border-radius:14px;border:2px solid var(--g);background:var(--card2);color:var(--ink);padding:10px 12px;text-align:left;cursor:pointer;font:inherit;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 4px 0 var(--g);transition:transform .15s}
+.tile:hover{transform:translateY(-2px)}
+.tile.on{background:var(--g);color:var(--be)}
+.tile .z{font-size:14px;font-weight:600;opacity:.8}
+.tile .sy{font-size:clamp(34px,5vw,48px);font-weight:800;line-height:1}
+.tile .nm{font-size:13px;line-height:1.25;direction:rtl;text-align:right;font-weight:600}
+.tile .pr{display:block;height:5px;border-radius:5px;background:rgba(31,74,50,.18);overflow:hidden;margin-top:6px}
+.tile.on .pr{background:rgba(233,212,182,.3)}
+.tile .pr i{display:block;height:100%;background:var(--gold);width:0}
+.tile.on .pr i{background:var(--be)}
+.tile.all{background:var(--gold);border-color:#6f4f12;box-shadow:0 4px 0 #6f4f12;color:#fff8ea}
+.tile.all .pr{display:none}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}}
+.chhead{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;border-top:3px solid var(--g);padding-top:20px}
+.score{font-weight:700;font-size:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.bar{height:10px;border-radius:9px;background:rgba(31,74,50,.15);width:200px;overflow:hidden}.bar i{display:block;height:100%;background:var(--g);width:0;transition:width .3s}
+.laws{background:var(--g);color:var(--be);border-radius:18px;padding:18px 22px;margin:18px 0 26px}
+.laws h3{color:#fff}
+.laws ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px 22px}
+.laws li{padding:6px 0;border-bottom:1px solid rgba(233,212,182,.25)}
+.laws .lt{font-weight:600;color:#fff;display:inline-block}
+.q{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px 20px;margin-bottom:14px}
+.qh{display:flex;gap:14px;align-items:flex-start}
+.qn{flex:none;width:38px;height:38px;border-radius:10px;background:var(--g);color:var(--be);display:grid;place-items:center;font-weight:800}
+.qb{flex:1}
+.qq{direction:ltr;text-align:left}
+.qq p{font-size:17px;font-weight:500;margin:4px 0 12px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(max-width:620px){.opts{grid-template-columns:minmax(0,1fr)}}
+button{font:inherit;font-size:16px;min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card2);color:var(--ink);cursor:pointer;font-weight:500}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opt{text-align:left}
+.tbr{margin:12px 0}.tbr .lb{font-weight:600;font-size:14px;margin-bottom:6px;color:var(--gold)}.tbq .qn{width:auto;padding:0 10px;font-size:14px}.tbq .tbr .opts{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.tbr .opt{padding:9px 10px;font-size:14px}.tbq .sol p{unicode-bidi:isolate;text-align:right}
+.opt:hover{border-color:var(--g)}
+.opt.r{background:var(--g);border-color:var(--g);color:#fff;font-weight:700}
+.opt.w{background:var(--nob);border-color:var(--no);color:var(--no);text-decoration:line-through}
+.act{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.ghost{background:transparent;border-color:var(--g);font-weight:600}
+.sol{margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--card2);border:1px dashed var(--line)}
+.sol .fb{font-weight:800;margin-bottom:6px}
+.sol .fb.ok{color:var(--ok)}.sol .fb.no{color:var(--no)}
+.sol p{margin:.25em 0}
+.sol .m{direction:ltr;text-align:left;font-weight:600;background:rgba(31,74,50,.07);border-radius:8px;padding:4px 10px;margin:6px 0;font-size:16px;overflow-x:auto}
+.sol .ans{display:inline-block;background:var(--g);color:var(--be);padding:2px 12px;border-radius:8px;font-weight:700;margin-top:6px}
+.warn{background:#F7E3B8;border-inline-start:4px solid var(--gold);padding:8px 12px;border-radius:8px;margin-top:8px;font-size:15px}
+.tbl{overflow-x:auto;background:var(--card2);border:1.5px solid var(--line);border-radius:16px;margin:10px 0 20px}
+table{border-collapse:collapse;width:100%;direction:ltr;font-size:15px;min-width:760px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--g);color:var(--be);font-weight:600;font-size:14px}
+td:first-child{font-weight:800;font-size:17px}
+tr:last-child td{border-bottom:0}
+.lewis{font-family:ui-monospace,Consolas,monospace;white-space:pre;font-size:14px;line-height:1.25}
+.top{position:fixed;bottom:16px;left:16px;z-index:5;background:var(--g);color:var(--be);border-color:var(--g);border-radius:999px;font-weight:700;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+footer{background:var(--g);color:var(--be);text-align:center}
+footer b{color:#fff;font-size:24px}
+.ctl{display:flex;gap:8px;flex-wrap:wrap}
+.ctl button.on{background:var(--g);color:var(--be);border-color:var(--g)}
+.excl{background:#9C6F1E;color:#FBF6EC;border-bottom:3px solid #1F4A32}.excl .in{display:flex;align-items:center;gap:12px;padding:12px 16px;max-width:1100px;margin:0 auto}.excl .ic{font-size:24px;line-height:1}.excl b{display:block;font-size:16px;font-weight:800}.excl span:not(.ic){display:block;font-size:14px;font-weight:600;opacity:.95;margin-top:2px}
+.masc{display:flex;align-items:flex-end;gap:10px;margin-bottom:14px}
+.masc img{width:84px;height:84px;flex:none;border-radius:50%;filter:drop-shadow(0 3px 6px rgba(31,74,50,.25));animation:bob 3.2s ease-in-out infinite}
+.bub{position:relative;margin:0 0 10px;background:#FBF6EC;border:1.5px solid #D4B88E;border-radius:16px 16px 4px 16px;padding:8px 12px;font-size:14px;font-weight:500;line-height:1.5;color:#1F4A32}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.masc img{animation:none}}
+.fmasc{display:block;width:64px;height:64px;margin:0 auto 4px;border-radius:50%}.fbye{margin:0 0 8px;font-weight:600}
+.lew{direction:ltr;background:#FBF6EC;border:1.5px solid #D4B88E;border-radius:14px;padding:8px;margin:8px 0 12px;text-align:center}
+.lew h4{margin:0 0 4px;font-size:13px;color:#9C6F1E;text-align:left}
+.lew svg{width:100%;max-width:300px;height:auto;display:block;margin:0 auto}
+.lew .wm{text-align:center;font-size:12px;color:#4d6a57;margin-top:2px}.lew .wm img{width:26px;height:26px;border-radius:50%}
+.src{display:inline-block;direction:ltr;background:#9C6F1E;color:#FBF6EC;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;margin-bottom:6px}
+.rp{unicode-bidi:isolate;text-align:right}.oimg{display:block;width:100%;max-width:230px;height:auto;background:#fff;border-radius:8px;padding:4px;margin-top:4px}
+.qimg{display:block;width:100%;max-width:560px;height:auto;background:#fff;border:1.5px solid #D4B88E;border-radius:12px;padding:6px;margin:4px 0 10px}
+.exin{display:flex;gap:12px;align-items:center;background:#1F4A32;color:#E9D4B6;border-radius:16px;padding:14px 16px;margin:10px 0 18px}
+.exin img{width:58px;height:58px;flex:none;border-radius:50%}.exin b{display:block;font-size:16px;color:#fff}.exin span{display:block;font-size:14px;margin-top:3px}
+.exsec{border-top:3px solid #9C6F1E;margin:26px 0 12px;padding-top:12px}.exsec h3{margin:0;direction:ltr;text-align:right}.exsec p{margin:2px 0 0;color:#4d6a57}
+.tile.ex{background:#9C6F1E;border-color:#6e4e14;color:#FBF6EC;box-shadow:0 4px 0 #6e4e14}.tile.ex.on{background:#1F4A32;border-color:#1F4A32}
+.tile.ex .pr{background:rgba(255,255,255,.3)}.tile.ex .pr i{background:#FBF6EC}
+
+.tiles .th{grid-column:1/-1;direction:rtl;font-weight:800;color:var(--gold);font-size:16px;margin-top:6px}
+.tile .sy{font-size:clamp(28px,4vw,40px)}
+.tile .z{font-size:12px}
+.only{display:inline-block;direction:ltr;unicode-bidi:isolate;background:var(--no);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;line-height:1.5}
+.tile .only{font-size:9.5px;padding:1px 6px;align-self:flex-start;white-space:nowrap}
+.q>.only,.qb>.only{margin-bottom:6px}
+.notes{display:grid;gap:12px;margin:14px 0 26px}
+.notes img{display:block;width:100%;max-width:760px;height:auto;margin:0 auto;background:#fff;border:1.5px solid var(--line);border-radius:14px}
+.why{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.why li{padding:8px 12px;border-radius:10px;background:rgba(31,74,50,.05);border-inline-start:4px solid var(--line)}
+.why li.ok{background:var(--okb);border-inline-start-color:var(--g)}
+.why li.me{background:var(--nob);border-inline-start-color:var(--no)}
+.why b.k{display:inline-block;direction:ltr;unicode-bidi:isolate;margin-inline-end:6px}
+.sol h4{margin:10px 0 2px;font-size:15px;color:var(--gold)}
+.qimg{max-width:460px;max-height:340px;width:auto;max-width:min(100%,460px);object-fit:contain}
+.qimg.wide{max-height:none}
+</style>
+</head>
+<body>
+
+<div class="excl" role="note"><div class="in"><span class="ic">🔒</span><div><b>هذا الموقع مخصص لطلاب دورة الفاينل ودورة الفل كورس فقط</b><span>ممنوع نشره أو مشاركته مع أي أحد ثاني</span></div></div></div>
+<header class="band hero" id="top">
+<div class="in grid">
+<div>
+<div class="masc"><img src="mascot.png" alt="شخصية معهد النجار" width="84" height="84"><p class="bub">هلا والله! 👋 راجع القوانين أول، وبعدين ادخل على الامتحانات. وإذا علقت أنا معاك خطوة خطوة.</p></div>
+<p class="brand">AL-NAJJAR Learning Center · النجار</p>
+<h1 dir="ltr" style="text-align:right">Revision Phycs 101 -111</h1>
+<p class="lead">أول شي مراجعة القوانين شابتر شابتر، وبعدها الامتحانات السابقة بنفس ترتيب أسئلتها. اختار الإجابة وبيطلع لك الحل، وليش الصح صح والغلط غلط.</p>
+<div class="stat"><div><b id="stTot">0</b><span>سؤال</span></div><div><b id="stDone">0</b><span>جاوبتهم</span></div><div><b id="stOk">0</b><span>صح</span></div></div>
+</div>
+<div class="tiles" id="tiles"></div>
+</div>
+</header>
+
+<main class="band" style="padding-top:0"><div class="in" id="chap"></div></main>
+
+<footer class="band"><img class="fmasc" src="mascot.png" alt="" width="64" height="64"><p class="fbye">بالتوفيق في الفاينل! 💚</p><b>النجار</b><p style="margin:.3em 0 0">AL-NAJJAR Learning Center · Revision Phycs 101 -111 للاستخدام الشخصي</p></footer>
+<button class="top" id="toTop" onclick="document.getElementById('top').scrollIntoView()">↑ الفصول</button>
+
+<script>
+{
+
+const NOTES={"1": ["a-01", "a-02"], "2": ["a-03", "a-04", "a-05", "a-06", "a-07", "a-08", "a-09", "a-10"], "3": ["a-11", "a-12", "a-13", "a-14", "a-15"], "4": ["d-1", "d-2", "d-3", "d-4", "d-5", "d-6", "d-7"], "5": ["e-1", "e-2", "e-3", "e-4", "f-1", "f-2", "f-3"], "6": ["g-01", "g-02", "g-03", "g-04", "g-05", "g-06", "g-07", "g-08"], "7": ["g-09", "g-10", "g-11", "g-12", "g-13"], "8": ["ch8n-1", "ch8n-2", "ch8n-3", "ch8n-4", "ch8n-5"], "9": ["g-19", "g-20", "g-21", "g-22"], "10": ["g-23", "g-24", "g-25", "g-26", "g-27", "g-28"], "22": ["h-02", "h-04", "h-05", "h-06", "h-07", "h-20"]};
+const L='abcde';
+const T=s=>String(s).replace(/\s?[x×]\s?10\^(-?\d+)/g,' × 10<sup>$1</sup>').replace(/10\^(-?\d+)/g,'10<sup>$1</sup>').replace(/\[\[(.+?)\]\]/g,'<bdi dir="ltr">$1</bdi>');
+function Q(q,o,a,s,why,x){return Object.assign({q,o,a,s,why},x||{})}
+/* Chapter 10 - Rotational motion (based on ALNAJJAR rules, ch.10 pages) */
+const CH10_LAWS=[
+['Angular position','θ (rad)  ·  1 rev = 360° = 2π rad'],
+['Degree → rad','× π/180'],
+['Angular displacement','Δθ = θf − θi'],
+['Arc length','s = r θ  (θ بالـ rad فقط)'],
+['Angular velocity','ω = Δθ / Δt  (rad/s)'],
+['Linear ↔ angular speed','v = r ω'],
+['Angular acceleration','α = Δω / Δt  (rad/s²)'],
+['Centripetal acceleration','a_c = v²/r = r ω²'],
+['Tangential acceleration','a_t = r α'],
+['Total acceleration','a = √(a_t² + a_c²)'],
+['Rotational kinematics','ωf = ωi + αt ·  ωf² = ωi² + 2αΔθ ·  Δθ = ωi t + ½αt²'],
+['Uniform rotation','ω = constant ⇒ α = 0'],
+];
+
+const CH10_Q=[
+Q(`A wheel turns through an angle of 60°. Express this angle in radians.`,
+['π/6','π/3','π/2','2π/3'],1,
+[`تحويل من degree إلى radian: اضرب في π/180.`,`$θ = 60 × π/180 = π/3 rad`],
+[`غلط: π/6 = 30°. هذا يطلع لو قسمت على 2 بدل ما تضرب في π/180.`,
+`صح: 60 × π/180 = π/3 rad.`,
+`غلط: π/2 = 90°، يعني حولت 90 بدل 60.`,
+`غلط: 2π/3 = 120°، يعني ضعفت الزاوية.`]),
+
+Q(`A wheel makes 5 full revolutions. Its angular displacement in radians is:`,
+['5π','10π','2.5π','20π'],1,
+[`دورة واحدة = 2π rad، إذن:`,`$Δθ = 5 × 2π = 10π rad`],
+[`غلط: 5π يعني نصف دورة لكل دورة، بس الدورة = 2π.`,
+`صح: 5 × 2π = 10π rad.`,
+`غلط: 2.5π يطلع لو قسمت 5 على 2 بالغلط.`,
+`غلط: 20π يطلع لو ضربت 5 في 4π (يعني حطيت 4π بدل 2π).`]),
+
+Q(`A point on a circular path of radius r = 2 m moves through a central angle θ = 3 rad. The arc length (in m) is:`,
+['1.5','6','0.67','5'],1,
+[`القانون: s = r θ، والزاوية لازم تكون بالـ radian (وهي 3 rad).`,`$s = 2 × 3 = 6 m`],
+[`غلط: 1.5 = 3 ÷ 2، يعني قسمت بدل ما تضرب.`,
+`صح: s = rθ = 6 m.`,
+`غلط: 0.67 = 2 ÷ 3، يعني قلبت القانون.`,
+`غلط: 5 = 2 + 3، جمعت r و θ بدل ما تضربهم.`]),
+
+Q(`A wheel rotates through an angular displacement of 4π rad in 2 s. Its average angular velocity (in rad/s) is:`,
+['π','2π','4π','8π'],1,
+[`ω = Δθ / Δt = 4π / 2 = 2π rad/s`],
+[`غلط: π يطلع لو قسمت 4π على 4 بالغلط.`,
+`صح: 4π / 2 = 2π rad/s.`,
+`غلط: 4π يعني نسيت القسمة على الزمن.`,
+`غلط: 8π يطلع لو ضربت بدل ما تقسم.`]),
+
+Q(`A point on a rotating wheel has radius r = 0.5 m and angular velocity ω = 4 rad/s. Its linear speed (in m/s) is:`,
+['0.125','2','8','4.5'],1,
+[`القانون: v = r ω`,`$v = 0.5 × 4 = 2 m/s`],
+[`غلط: 0.125 = 0.5 ÷ 4، يعني قسمت بدل ما تضرب.`,
+`صح: v = 0.5 × 4 = 2 m/s.`,
+`غلط: 8 يطلع لو ضربت في 2 مرة (r = 1 m).`,
+`غلط: 4.5 = 0.5 + 4، جمعت بدل الضرب.`]),
+
+Q(`A wheel's angular velocity increases uniformly from 2 rad/s to 10 rad/s in 4 s. Its angular acceleration (in rad/s²) is:`,
+['1','2','3','8'],1,
+[`α = Δω / Δt = (ωf − ωi) / Δt`,`$α = (10 − 2) / 4 = 2 rad/s²`],
+[`غلط: 1 تطلع لو قسمت 4 على 4 بالغلط (مو فرق السرعات).`,
+`صح: (10 − 2)/4 = 2 rad/s².`,
+`غلط: 3 = (10 + 2)/4، جمعت السرعتين بدل ما تطرحهم.`,
+`غلط: 8 = Δω فقط، نسيت تقسم على الزمن.`]),
+
+Q(`A point is at radius r = 0.5 m on a wheel with angular velocity ω = 4 rad/s. The centripetal acceleration (in m/s²) is:`,
+['2','8','32','4'],1,
+[`a_c = r ω² = 0.5 × 16 = 8 m/s²`,`(أو بالقانون v²/r: v = 2 m/s ← 4/0.5 = 8 ✓)`],
+[`غلط: 2 = v، يعني أعطيت السرعة الخطية بدل التسارع.`,
+`صح: a_c = rω² = 8 m/s².`,
+`غلط: 32 = ω²/r، قلبت القانون (القسمة على r بدل الضرب).`,
+`غلط: 4 = ω، أعطيت السرعة الزاوية بدل التسارع.`]),
+
+Q(`A point is at radius r = 2 m on a wheel whose angular acceleration is α = 3 rad/s². The tangential acceleration (in m/s²) is:`,
+['1.5','6','0.67','5'],1,
+[`a_t = r α = 2 × 3 = 6 m/s²`],
+[`غلط: 1.5 = 3 ÷ 2، قسمت بدل ما تضرب.`,
+`صح: a_t = rα = 6 m/s².`,
+`غلط: 0.67 = 2 ÷ 3، قلبت القانون.`,
+`غلط: 5 = 2 + 3، جمعت بدل الضرب.`]),
+
+Q(`At a certain instant a point on a rotating object has tangential acceleration a_t = 6 m/s² and centripetal acceleration a_c = 8 m/s². Its total acceleration (in m/s²) is:`,
+['14','2','10','7'],2,
+[`التسارعين متعامدين، فنجمعهم بفيثاغورس:`,`$a = √(a_t² + a_c²) = √(36 + 64) = √100 = 10 m/s²`],
+[`غلط: 14 = 6 + 8، جمعتهم جمع عادي، والتسارعين متعامدين.`,
+`غلط: 2 = 8 − 6، طرحتهم.`,
+`صح: √(36+64) = 10 m/s².`,
+`غلط: 7 = (6 + 8)/2، أخذت المتوسط.`]),
+
+Q(`A wheel starts with angular velocity ω_i = 2 rad/s and has constant angular acceleration α = 4 rad/s². The angular displacement (in rad) in t = 2 s is:`,
+['4','8','12','16'],2,
+[`Δθ = ω_i t + ½ α t²`,`$Δθ = 2(2) + ½(4)(2)² = 4 + 8 = 12 rad`],
+[`غلط: 4 = ω_i t فقط، نسيت حد التسارع.`,
+`غلط: 8 = ½ α t² فقط، نسيت حد السرعة الابتدائية.`,
+`صح: 4 + 8 = 12 rad.`,
+`غلط: 16 = α t²، نسيت الـ ½ من القانون.`]),
+
+Q(`A wheel rotates at constant angular velocity ω = 3 rad/s for 10 s. Its angular acceleration (in rad/s²) is:`,
+['3','0','30','0.3'],1,
+[`السرعة الزاوية ثابتة ← حركة دورانية منتظمة ← α = Δω / Δt = 0`],
+[`غلط: 3 هي السرعة الزاوية، مو التسارع.`,
+`صح: ω ثابتة ← α = 0.`,
+`غلط: 30 = ω × t، وهذا الزاوية (Δθ) مو التسارع.`,
+`غلط: 0.3 = ω / 10، ما في قانون بهالشكل.`]),
+
+Q(`A wheel turns at 2 revolutions per second. Its angular velocity (in rad/s) is:`,
+['2π','4π','2','8π'],1,
+[`1 rev = 2π rad ← ω = 2 rev/s × 2π = 4π rad/s`],
+[`غلط: 2π يعني دورة واحدة بالثانية.`,
+`صح: 2 × 2π = 4π rad/s.`,
+`غلط: 2 هي الدورات، مو الـ rad/s (نسيت تحول).`,
+`غلط: 8π يطلع لو ضربت 2 × 4π.`]),
+];
+
+/* Chapter 22 - PHYCS 111 only */
+const C22=[
+{q:`How many electrons are required to make a charge of magnitude Q = 3.2 μC?`,s:[`$n = Q/e = 3.2×10^-6 / 1.6×10^-19 = 2×10^13`,`الإلكترون شحنته سالبة: لو الشحنة المطلوبة موجبة فالعدد هو 2×10^13 بروتون (أو الجسم يفقد هالعدد من الإلكترونات).`]},
+{q:`If an object accepts (2 × 10^7 e), what is its charge?`,s:[`اكتسب إلكترونات ← شحنته <b>سالبة</b>.`,`$Q = −n e = −(2×10^7)(1.6×10^-19) = −3.2×10^-12 C = −3.2 pC`]},
+{q:`If an object contains (4 × 10^3 e) and (2 × 10^3 p), what is its net charge?`,s:[`$Q = (np − ne) e = (2×10^3 − 4×10^3)(1.6×10^-19)`,`$Q = −3.2×10^-16 C`,`الإشارة سالبة لأن الإلكترونات أكثر.`],warn:`بالمذكرة مطبوع أس الإلكترونات −3، وعدد الإلكترونات ما يصير كسر. الحل على 10³.`},
+Q(`If an electron is released from rest in a uniform electric field directed to the left, as shown in the figure, then:`,['the electron will remain at rest.','the electron will accelerate toward the right.','the electron will accelerate toward the left.','the electron will move with constant speed to the left.','the electron will move with constant speed to the right.'],1,
+[`الإلكترون سالب ← القوة عليه <b>عكس</b> اتجاه المجال ← لليمين: [[F = qE]].`],
+[`غلط: عليه قوة، فما يظل ساكن.`,`صح: عكس المجال، وقوة ثابتة يعني تسارع.`,`غلط: هذا اتجاه حركة البروتون.`,`غلط: فيه قوة، فالسرعة مو ثابتة.`,`غلط: الاتجاه صح بس السرعة تزيد.`],{img:'fig/c22-2.png'}),
+{q:`An electron, proton and neutron enter a uniform electric field directed to the right as shown in the figure. The correct path taken by the electron is:`,img:'fig/c22-1.png',s:[`الإلكترون سالب ← ينحرف عكس المجال (لليسار).`,`<b>Path 1</b>.`,`النيوترون يمشي مستقيم (مسار 2) والبروتون ينحرف لليمين. لاحظ إنه أثقل بكثير، فانحرافه أقل من الإلكترون (مسار 3 أو 4).`]},
+Q(`Two identical point charges are arranged as shown in the figure, at which point the field intensity is the greatest?`,['A','B','C','A & B','∞'],0,
+[`شدة المجال تبين من <b>تقارب خطوط المجال</b> ومن القرب من الشحنة: A ألصق بالشحنة والخطوط عنده كثيفة.`],
+[`صح: A أقرب نقطة لشحنة.`,`غلط: B أبعد، الخطوط أقل كثافة.`,`غلط: C بالنص بين شحنتين متساويتين، المجال صفر.`,`غلط: B أضعف من A.`,`غلط: المجال بالمالانهاية صفر.`],{img:'fig/c22-3.png'}),
+Q(`Which one of the diagrams below is not a possible electric field configuration for a region of space which does not contain any charges?`,['a','b','c','d','e'],3,
+[`خطوط المجال <b>ما تتقاطع أبداً</b>.`],
+[`انتبه: الرسمة a خطوطها تطلع من نقطة بالنص، وهذا يحتاج شحنة هناك. فهي بعد مشكلة.`,`مو الجواب: خطوط تتقارب بدون تقاطع.`,`مو الجواب: مجال منتظم.`,`صح: الخطوط تتقاطع، وهذا مستحيل.`,`مو الجواب: خطوط منحنية بدون تقاطع.`],{img:'fig/c22-4.png',warn:`الرسمة a بعد ما تصير بمنطقة بدون شحنات (الخطوط تطلع من نقطة). الجواب المقصود d.`}),
+Q(`Between the +Q and the +3Q charge, which of them experiences the greater electric field due to an +5Q charge separated from any of them by a radial distance d?`,['The +Q','The +3Q','The same for Both.','None of the above.'],2,
+[`المجال يعتمد على شحنة <b>المصدر</b> والمسافة: [[E = k(5Q)/d²]]. نفسه للاثنين.`],
+[`غلط: المجال ما يعتمد على الشحنة اللي تتأثر.`,`غلط: الـ<b>قوة</b> عليها أكبر، بس المجال لا.`,`صح.`,`غلط.`],{img:'fig/c22-5.png'}),
+Q(`Two small charged objects repel each other with a force F when separated by a distance (d). If the charge on each object is doubled and the distance between them stayed the same, then the force between them becomes:`,['F','2F','4F','F/2','F/4'],2,
+[`$F' = k (2q1)(2q2)/d² = 4F`],
+[`غلط: الشحنات تغيرت.`,`غلط: ضاعفنا <b>الثنتين</b> مو وحدة.`,`صح: 2×2 = 4.`,`غلط: الشحنة بالبسط، القوة تزيد.`,`غلط.`],{img:'fig/c22-6.png'}),
+Q(`If you increase the distance between two positive point charges by a factor of four and quadruple both charges, what will happen to the electric force between them?`,['The force will increase by a factor of four.','The force will increase by a factor of two.','The force will decrease by a factor of sixteen.','The force will decrease by a factor of four.','No change.'],4,
+[`$F' = k (4q1)(4q2)/(4r)² = (16/16) F = F`],
+[`غلط: هذا لو ربّعت شحنة وحدة وما غيرت المسافة.`,`غلط.`,`غلط: هذا لو غيرت المسافة بس.`,`غلط: هذا لو ربّعت شحنة وحدة.`,`صح: 16 بالبسط و16 بالمقام.`]),
+{q:`The electron of a hydrogen atom is at a distance 5.3×10^-11 m from the nucleus which contains one proton. Find the magnitude of the electric force (in N) between the proton and the electron.`,img:'fig/c22-7.png',s:[`$F = k e²/r² = (9×10^9)(1.6×10^-19)² / (5.3×10^-11)²`,`$F = 8.2×10^-8 N`]},
+{q:`A charged particle (charge = +2e) is sent at high speed toward a gold nucleus (charge = +79e). What is the magnitude of the electrical force (in N) acting on the particle when it is 2.0×10^-14 m from the gold nucleus?`,s:[`$F = k (2e)(79e)/r²`,`$F = (9×10^9)(158)(1.6×10^-19)² / (2.0×10^-14)²`,`$F = 91 N`]},
+{q:`Two identical point charges are placed a distance r = 0.3 m apart. If the magnitude of the electric force between them is 4 N, then find the charge Q (in μC).`,img:'fig/c22-8.png',s:[`$F = k Q²/r²  →  Q = √(F r²/k)`,`$Q = √(4 × 0.09 / 9×10^9) = 6.32×10^-6 C = 6.32 μC`]},
+{q:`Two small spheres spaced 35.0 cm apart have equal charge. How many excess electrons must be present on each sphere if the magnitude of the force of repulsion between them is 2.2×10^-20 N?`,s:[`$q = √(F r²/k) = √(2.2×10^-20 × 0.35² / 9×10^9) = 5.47×10^-16 C`,`$n = q/e = 5.47×10^-16 / 1.6×10^-19 ≈ 3.4×10^3 electrons`]},
+{q:`Three point charges are placed as shown in the figure. If |q| = 5 μC and a = 0.3 m, find the magnitude of the net electric force (in N) on the charge (−q) placed at the origin.`,img:'fig/c22-9.png',s:[`اليسار (−q) يتنافر معها ← يدفعها يمين. اليمين (+q) يجذبها ← يمين.`,`$F = 2 k q²/a² = 2 (9×10^9)(5×10^-6)² / 0.3²`,`$F = 5 N  (+x)`]},
+{q:`Three point charges q1 = −20 μC, q2 = +40 μC, and q3 = +40 μC fixed along the x-axis as shown. Find the magnitude of the net electric force (in N) on q1 at the origin.`,img:'fig/c22-10.png',s:[`q2 و q3 الاثنين يجذبون q1 لليمين، فنجمع.`,`$F = k |q1 q2| / 0.4² + k |q1 q3| / 0.8²`,`$F = 45 + 11.25 = 56.25 N`]},
+{q:`Three point charges with Q1 = +5 nC, q, and Q2 = +9 nC are aligned as shown. If the distance between Q1 and Q2 is D = 10 mm, find the distance d (in mm) between Q1 and q so that the net force on q is zero.`,img:'fig/c22-11.png',s:[`$k Q1 q / d² = k Q2 q / (D − d)²`,`$d = D √Q1 / (√Q1 + √Q2) = 10 √5 / (√5 + √9) = 4.27 mm`]},
+{q:`Three point charges are placed on the x-axis as shown. If the net electric force on Q2 is zero, find the charge Q1 (in μC).`,img:'fig/c22-12.png',s:[`Q3 سالبة تجذب Q2 لليمين ← لازم Q1 تجذبها لليسار ← Q1 <b>سالبة</b>.`,`$|Q1|/(2a)² = |Q3|/a²  →  |Q1| = 4 × 5 = 20`,`$Q1 = −20 μC`]},
+{q:`Given q1 = 1.0 nC, q2 = 4.0 nC, and q3 = −5 nC. If the net force on q3 is zero, find x.`,img:'fig/c22-13.png',s:[`x تنقاس من q2 (حسب الرسمة).`,`$q2/x² = q1/(2 − x)²  →  x = D √q2/(√q2 + √q1) = 2 × 2/3 = 1.33 m`]},
+{q:`Two point charges Q1 = +4 nC fixed at the origin and Q2 = +25 nC is 10 cm apart. Find the distance x (in cm) to point A at which the net electric field is zero.`,img:'fig/c22-14.png',s:[`$k Q1/x² = k Q2/(10 − x)²`,`$x = 10 √4 / (√4 + √25) = 20/7 = 2.86 cm`]},
+{q:`A particle of charge q = +5 μC, mass m = 0.05 kg is released from rest at a point 0.5 m from a fixed charge Q = +20 μC. Find the magnitude of the initial acceleration (in m/s²).`,img:'fig/c22-15.png',s:[`$F = k q Q / r² = (9×10^9)(5×10^-6)(20×10^-6)/0.25 = 3.6 N`,`$a = F/m = 3.6/0.05 = 72 m/s²`]},
+Q(`A negative point charge q = −10 μC is placed in a uniform electric field E = (8i + 6j)×10^6 N/C. Find the electric force F acting on the charge.`,['F = 80i + 60j','F = 80i − 60j','F = −80i + 60j','F = −80i − 60j','Zero'],3,
+[`$F = qE = (−10×10^-6)(8i + 6j)×10^6 = −80i − 60j N`],
+[`غلط: نسيت إشارة الشحنة.`,`غلط: الإشارتين لازم تنقلب.`,`غلط: الإشارتين لازم تنقلب.`,`صح.`,`غلط: فيه مجال وفيه شحنة.`],{img:'fig/c22-16.png'}),
+{q:`Two charges are placed as shown in the figure. If q = 10 nC and a = 3 m, find the magnitude of the net electric field (in N/C) at point P (the origin).`,img:'fig/c22-17.png',s:[`$E1 = E2 = k q/a² = (9×10^9)(10×10^-9)/9 = 10 N/C`,`الشحنتين سالبتين: واحد باتجاه +x والثاني +y (متعامدين).`,`$E = √(10² + 10²) = 14.1 N/C`]},
+Q(`Two charges are placed as shown in the figure. The magnitude of the net electric field (N/C) at the origin (point O) is:`,['7kQ/a','kQ/a²','5kQ/a','7kQ/a²','5kQ/a²'],4,
+[`$Ex = k(4Q)/a² ,  Ey = k(3Q)/a²`,`$E = (kQ/a²) √(4² + 3²) = 5kQ/a²`],
+[`غلط: المجال يقسم على a² والمتجهين متعامدين.`,`غلط.`,`غلط: المقام لازم a².`,`غلط: جمعت 3+4 وهم متعامدين.`,`صح.`],{img:'fig/c22-18.png'}),
+{q:`Four identical point charges (q = +2 nC) are located on the corners of square abcd of side length 0.1 m. The net force exerted on the charge at corner b by the other three charges is 8 mN. Find the net electric field (in N/C) at point b.`,img:'fig/c22-20.png',s:[`$E = F/q = 8×10^-3 / 2×10^-9 = 4×10^6 N/C`],warn:`للعلم: لو حسبت القوة من الشحنات والأبعاد تطلع حوالي 6.9 μN مو 8 mN، فأرقام السؤال مو متناسقة. نستخدم المعطى.`},
+{q:`Three point charges are placed on the corners of a square of side a = 0.3 m as shown. Calculate the net electric force on Q1. Give its magnitude and direction.`,img:'fig/c22-19.png',s:[`$F12 = (9×10^9)(10×10^-6)² / 0.3² = 10 N  (−x)`,`$F13 = (9×10^9)(10×10^-6)(5×10^-6) / 0.3² = 5 N  (−y)`,`$F = √(10² + 5²) = 11.18 N`,`الاتجاه 26.6° تحت المحور −x.`]},
+Q(`Three point charges of equal magnitude Q reside at the corners of an equilateral triangle of side length L. If the electric force between any two point charges is F₀, then the net electric force on any one of the charges is:`,['F₀','3F₀','2F₀','√3 F₀','F₀/3'],3,
+[`على أي شحنة قوتين مقدار كل وحدة F₀ وبينهم 60°.`,`$F = √(F₀² + F₀² + 2F₀² cos60) = √3 F₀`],
+[`غلط: هذا لو الزاوية بينهم 120°.`,`غلط: ما في إلا قوتين.`,`غلط: هذا لو بنفس الاتجاه.`,`صح.`,`غلط.`],{img:'fig/c22-21.png',warn:`على فرض إن الشحنات نفس الإشارة.`}),
+{q:`Three equal positive point charges Q = 6.0 nC are located at the corners of an equilateral triangle of side a = 15.0 cm. Find the magnitude of the net electric force (in μN) on each charge.`,img:'fig/c22-22.png',s:[`$F₀ = (9×10^9)(6×10^-9)² / 0.15² = 14.4 μN`,`$F = √3 F₀ = 24.9 μN`]},
+{q:`Find the net electrostatic force on q3 if q1 = q3 = 5 μC, q2 = 2 μC and a = 10 cm.`,img:'fig/c22-23.png',s:[`حسب الرسمة: q1 و q3 موجبتين و q2 سالبة.`,`$F13 = k q1 q3 / (2a²) = 11.25 N  (45° فوق +x)`,`$F23 = k q2 q3 / a² = 9 N  (−x)`,`$Fx = 11.25 cos45 − 9 = −1.05 N ,  Fy = 11.25 sin45 = 7.95 N`,`$F = 8.02 N  ، بزاوية 97.5° من +x`]},
+{q:`Three charges are arranged as shown. Find the magnitude of the electrostatic force on the −3.00 nC charge.`,img:'fig/c22-24.png',s:[`من 5 nC (لفوق): [[F1 = 9×10^9 (5×10^-9)(3×10^-9)/0.2² = 3.375×10^-6 N]]`,`من 6 nC: [[r² = 0.2² + 0.3² = 0.13]]`,`$F2 = 9×10^9 (6×10^-9)(3×10^-9)/0.13 = 1.246×10^-6 N`,`$θ = tan⁻¹(0.2/0.3) = 33.7°`,`$Fx = 1.246 cos33.7 = 1.04×10^-6 N`,`$Fy = 3.375 + 1.246 sin33.7 = 4.07×10^-6 N`,`$F = √(Fx² + Fy²) = 4.20×10^-6 N`]},
+Q(`For a set of four point charges shown in the figure. The magnitude of the electric field (E₀) at the center O is:`,['E₀ = 0','E₀ = kq²/16R²','E₀ = kq²/4R²','E₀ = 4kq²/R²','None of the above'],0,
+[`كل شحنتين متقابلتين متساويتين وعلى نفس البعد ← مجالهم يلغي بعض.`],
+[`صح: صفر.`,`غلط: المجالات تلغي بعض. ووحدة q² مو وحدة مجال.`,`غلط.`,`غلط.`,`غلط.`],{img:'fig/c22-25.png'}),
+Q(`Three charges Q, −Q and q are placed at the corners of an equilateral triangle as shown. The direction of the net electric force exerted on the charge q is:`,['A','B','C','D','E'],2,
+[`على فرض q موجبة: +Q تدفعها لفوق يسار، و −Q تجذبها لتحت يسار.`,`المركبات العمودية تلغي بعض والأفقية لليسار ← C.`],
+[`غلط: هذا اتجاه نحو +Q.`,`غلط: هذي قوة −Q بروحها.`,`صح: لليسار.`,`غلط: هذي قوة +Q بروحها.`,`غلط: عكس الصح.`],{img:'fig/c22-26.png',warn:`السؤال ما حدد إشارة q. الحل على إنها موجبة (لو سالبة يصير الاتجاه E).`}),
+{q:`A small 45 g plastic ball carrying 2 μC is suspended in a uniform electric field by a 40 cm long string making 37° with the vertical. What is the value of the electric field (in N/C)?`,img:'fig/c22-27.png',s:[`$T sin37 = qE ,  T cos37 = mg`,`$E = mg tan37 / q = (0.045)(9.8)(0.754) / 2×10^-6`,`$E = 1.66×10^5 N/C`,`(لو استخدمت g = 10 و tan37 = 0.75 تطلع 1.69×10⁵).`]},
+{q:`An electron released from rest as shown. If its time of flight is 80 ns and v = 80×10^6 m/s, calculate the electric field E between the plates.`,img:'fig/c22-28.png',s:[`$a = v/t = 8×10^7 / 8×10^-8 = 1×10^15 m/s²`,`$E = m a / e = (9.1×10^-31)(1×10^15) / 1.6×10^-19`,`$E = 5.69×10^3 N/C`]},
+{q:`A proton started from rest as shown. If x = 50 cm and v = 10^7 m/s, calculate the electric field E between the plates and the final kinetic energy of the proton.`,img:'fig/c22-29.png',s:[`$a = v²/2x = 10^14 / 1 = 1×10^14 m/s²`,`$E = m a / e = (1.67×10^-27)(10^14) / 1.6×10^-19 = 1.04×10^6 N/C`,`$K = ½ m v² = ½(1.67×10^-27)(10^14) = 8.35×10^-14 J`]},
+];
+
+/* Jan 2016 final - PHYCS 101 */
+const Y16=[
+Q(`A particle moving along the x axis with its position given by x(t) = t² − 2t + 2 where x in m and t in s. At what time (in s) is the particle momentarily at rest?`,['1','2','3','4','5'],0,
+[`$v = dx/dt = 2t − 2 = 0  →  t = 1 s`],
+[`صح: v(1) = 0.`,`غلط: v(2) = 2 m/s.`,`غلط: v(3) = 4 m/s.`,`غلط: v(4) = 6 m/s.`,`غلط: v(5) = 8 m/s.`],{warn:`ورقة مفتاح الإجابات تكتب دوال مختلفة حسب النموذج (t² − 4t + 2 وغيرها)، وكل وحدة جوابها t = b/2.`}),
+Q(`The x coordinate of a particle moving along the x axis is shown in the figure. What is the particle’s average velocity (in m/s) between t = 1 s and t = 3 s?`,['1','2','3','4','5'],0,
+[`من الرسمة: [[x(1) = 2]] و [[x(3) = 4]].`,`$v_avg = (4 − 2)/(3 − 1) = 1 m/s`],
+[`صح: 1 m/s.`,`غلط: 2 هي Δx بدون قسمة على الزمن.`,`غلط: ما يطلع.`,`غلط: 4 هو x عند t=3.`,`غلط: ما يطلع.`],{img:'fig/o2.png'}),
+Q(`A car starts accelerating uniformly from an initial velocity v0 = 10 m/s reaching a velocity of v = 20 m/s while covering a distance of x = 150 m. What is the acceleration (in m/s²) of the car?`,['1','2','3','5','6'],0,
+[`$v² = v0² + 2 a x`,`$a = (400 − 100) / (2×150) = 1 m/s²`],
+[`صح: 1 m/s².`,`غلط: هذا لو x = 75 m.`,`غلط: لو x = 50 m.`,`غلط: لو x = 30 m.`,`غلط: لو x = 25 m.`],{warn:`الورقة كاتبة كل قيم النماذج (150, 75, 50, 30, 25). حلينا على 150، والباقي حسب الخيارات.`}),
+Q(`A boy throws a ball vertically upward with a speed v0 = 20 m/s. What is the ball’s acceleration (in m/s²) at maximum height?`,['10 downward','2 downward','0','2 upward','10 upward'],0,
+[`بعد الرمي ما في إلا الجاذبية: [[a = g = 10]] لتحت، حتى لما v = 0.`],
+[`صح.`,`غلط: g = 10 مو 2.`,`غلط: السرعة صفر بس التسارع لا.`,`غلط: الاتجاه والمقدار غلط.`,`غلط: الجاذبية لتحت.`]),
+Q(`A boy on top of a building throws a ball horizontally with a speed v0 = 10 m/s. If the ball strikes the ground x = 10 m from the base of the building, how high (y in m) is the building?`,['5','20','45','80','125'],0,
+[`$t = x/v0 = 1 s`,`$y = ½ g t² = 5 m`],
+[`صح: 5 m.`,`غلط: هذا لو x = 20 m.`,`غلط: لو x = 30.`,`غلط: لو x = 40.`,`غلط: لو x = 50.`],{img:'fig/o5.png'}),
+Q(`A block slides down a θ = 6° rough incline with a constant speed. What is the coefficient of kinetic friction μk between the incline and the block?`,['0.11','0.21','0.31','0.42','0.51'],0,
+[`سرعة ثابتة: [[mg sinθ = μ mg cosθ]] ← [[μ = tan θ]].`,`$μ = tan 6° = 0.105 ≈ 0.11`],
+[`صح: tan 6° ≈ 0.11.`,`غلط: هذا tan 12°.`,`غلط: tan 17°.`,`غلط: tan 23°.`,`غلط: tan 27°.`],{img:'fig/o6.png'}),
+Q(`A ball is tied to an end of string of length L = 0.40 m and rotated in a vertical circle. What is the minimum speed (in m/s) the ball must have at maximum height to make the circle?`,['2.00','2.55','3.00','3.54','4.00'],0,
+[`أقل سرعة عند القمة: [[T = 0]] ← [[mg = m v²/L]]`,`$v = √(g L) = √4 = 2.00 m/s`],
+[`صح: 2 m/s.`,`غلط: يعني L = 0.65 m.`,`غلط: L = 0.9 m.`,`غلط: L = 1.25 m.`,`غلط: L = 1.6 m.`],{img:'fig/o7.png'}),
+Q(`Find the work done (in J) by the force F = 2i + j N in displacing a particle Δr = 2i + 3j m.`,['7','9','11','13','15'],0,
+[`$W = F·Δr = 2(2) + 1(3) = 7 J`],
+[`صح: 7 J.`,`غلط: ما يطلع من dot product.`,`غلط: ما يطلع.`,`غلط: ما يطلع.`,`غلط: ما يطلع.`]),
+Q(`A 1500 kg car travels on a horizontal straight road with a constant speed of v = 20 m/s. What is the net (resultant) work done (in J) on the car as it travels a distance of d = 10 m?`,['0','15000','30000','150000','300000'],0,
+[`سرعة ثابتة ← [[ΔKE = 0]] ← الشغل الصافي = 0.`],
+[`صح: صفر.`,`غلط: الشغل الصافي مو شغل قوة وحدة.`,`غلط: ما تغيرت الطاقة.`,`غلط: ما تغيرت الطاقة.`,`غلط: 300000 هي KE نفسها، مو التغير.`],{img:'fig/o9.png'}),
+Q(`A block of mass m = 2 kg is held compressing a spring with k = 100 N/m a distance x = 0.2 m on a rough horizontal surface with μk = 0.1. The block is released from rest, what is the distance (in m) the block travels before coming to rest?`,['1','2','3','4','5'],0,
+[`$½ k x² = μ m g d`,`$½(100)(0.04) = 2 J = 0.1(2)(10) d = 2 d`,`$d = 1 m`],
+[`صح: 1 m.`,`غلط: الاحتكاك يستهلك 4 J وما عندنا إلا 2.`,`غلط: يحتاج 6 J.`,`غلط: يحتاج 8 J.`,`غلط: يحتاج 10 J.`],{img:'fig/o10.png'}),
+Q(`Three masses located along the y axis, m1 = 5 kg located at y1 = 5 m, m2 = 2 kg at y2 = 0 m and m3 = 3 kg at y3 = −5 m. What is the y coordinate (in m) of their common center of mass?`,['1','2','3','4','5'],0,
+[`$y_cm = Σ m y / Σ m = (25 + 0 − 15)/10 = 1 m`],
+[`صح: 1 m.`,`غلط: ما يطلع.`,`غلط: ما يطلع.`,`غلط: 4 لو جمعت (25+15)/10، نسيت إشارة y3.`,`غلط: ما يطلع.`],{img:'fig/o11.png'}),
+Q(`The figure shows the magnitude of a force F. What is the magnitude of the impulse (J in N·s) delivered by the force during the 6 second interval?`,['16','32','48','64','80'],0,
+[`المساحة = شبه منحرف: القاعدتين 6 و 2، الارتفاع 4.`,`$J = ½(6 + 2)(4) = 16 N·s`],
+[`صح: 16 N·s.`,`غلط: ما يطلع.`,`غلط: ما يطلع.`,`غلط: ما يطلع.`,`غلط: ما يطلع.`],{img:'fig/o12.png'}),
+Q(`A block of mass m1 = 6 kg initially moving to the right with a speed of v1i = 10 m/s collides with a second block of mass m2 = 4 kg moving to the left with a speed v2i = 10 m/s. After the collision m1 moves to the left with a speed v1f = 6 m/s and m2 to the right with speed v2f = 14 m/s. Which of the following statements is correct?`,['The collision is an elastic collision','The collision is an inelastic collision but not completely inelastic','The collision is a completely inelastic collision','The collision is not possible','None of the above'],0,
+[`$p: 60 − 40 = 20 ,  −36 + 56 = 20 ✓`,`$KE قبل: 300 + 200 = 500 J`,`$KE بعد: 108 + 392 = 500 J`,`الطاقة محفوظة ← elastic.`],
+[`صح: KE محفوظة.`,`غلط: ما ضاعت طاقة.`,`غلط: ما التصقوا.`,`غلط: الزخم والطاقة محفوظين.`,`غلط.`],{img:'fig/o13.png'}),
+Q(`A wheel starts rotating from rest with a constant angular acceleration α = 4 rad/s². How many radians does the wheel go through during the first 4 s of its motion?`,['32','50','72','98','128'],0,
+[`$θ = ½ α t² = 2 (16) = 32 rad`],
+[`صح: 32 rad.`,`غلط: هذا عند t = 5 s.`,`غلط: عند t = 6.`,`غلط: عند t = 7.`,`غلط: عند t = 8.`],{c10:1,warn:`الورقة كاتبة قيم النماذج (4,5,6,7,8 s). حلينا على 4 s.`}),
+{sec:'PART II: Answer the following questions', q:`(Problem 1) A 2 kg mass (m1) moving in the positive x direction with v1i = 4 m/s collides with m2 = 2 kg initially at rest. After the collision m1 moves with v1f = 1 m/s at θ1 = 37°. Find (a) v2f and θ2, (b) the change in energy.`,img:'fig/op1.png',
+s:[`الزخم محفوظ بالمحورين (الكتل متساوية فنشطبها).`,`$x: 4 = 1×0.8 + v2x  →  v2x = 3.2`,`$y: 0 = 1×0.6 + v2y  →  v2y = −0.6`,`$v2 = √(3.2² + 0.6²) = 3.26 m/s`,`$θ2 = tan⁻¹(0.6/3.2) = 10.6° تحت المحور`,`$ΔK = (1 + 10.6) − 16 = −4.4 J`,`لو v1f = 2: v2 = 2.68 m/s، θ2 = 26.6°، ΔK = −4.8 J. لو v1f = 3: v2 = 2.41 m/s، θ2 = 48.4°، ΔK = −1.2 J.`],
+warn:`الورقة كاتبة v1f = 1,2,3,4. القيمة 4 تعطي طاقة أكثر بعد الاصطدام (+6.4 J) وهذا مو ممكن بدون مصدر طاقة.`},
+];
+
+const F18=[
+Q(`The position of a particle as it moves along the x-axis is given for t ≥ 0 by x = t³ − 27t m, where t is in s. At what time (after t = 0) the particle will achieve its minimum speed?`,
+['3','4','5','6'],0,
+[`السرعة: [[v = dx/dt = 3t² − 27]].`,`أقل speed ممكنة هي صفر (المقدار ما ينزل تحت صفر):`,`$3t² − 27 = 0  ←  t² = 9  ←  t = 3 s`],
+[`صح: عند t = 3 تكون v = 0.`,
+`غلط: عند t = 4 تكون v = 21 m/s، مو صفر.`,
+`غلط: عند t = 5 تكون v = 48 m/s.`,
+`غلط: عند t = 6 تكون v = 81 m/s (السرعة تزيد مع الوقت بعد t = 3).`]),
+
+Q(`An automobile traveling along a straight road increases its speed from 30.0 m/s to 50.0 m/s in a distance of 200 m. If the acceleration is constant, how much time (in s) elapses while the auto moves this distance?`,
+['2.5','3.75','5','6.25'],2,
+[`التسارع ثابت، فالسرعة المتوسطة = متوسط السرعتين:`,`$v_avg = (30 + 50) / 2 = 40 m/s$`,`$t = d / v_avg = 200 / 40 = 5 s$`],
+[`غلط: بـ 2.5 s تقطع السيارة 40 × 2.5 = 100 m فقط.`,
+`غلط: بـ 3.75 s تقطع 150 m فقط.`,
+`صح: 40 × 5 = 200 m.`,
+`غلط: بـ 6.25 s تقطع 250 m.`]),
+
+Q(`A stone is thrown from the top of a building with an initial velocity of 20 m/s downward. If it reaches the ground in 5 s, what is the height of the building?`,
+['60','105','160','225'],3,
+[`رمية لتحت (نعتبر لتحت موجب):`,`$h = v0 t + ½ g t² = (20)(5) + ½(10)(25) = 100 + 125 = 225 m`],
+[`غلط: ما يطلع. السقوط الحر وحده ½gt² = 125 m، أكبر من 60.`,
+`غلط: ما يطلع من الصيغة الصحيحة.`,
+`غلط: ما يطلع من الصيغة الصحيحة.`,
+`صح: 100 + 125 = 225 m.`]),
+
+Q(`At time t = 0, a particle was thrown vertically upward from ground level and returns back to ground level again. The velocity versus time graph that describes its whole journey is: (Assuming the positive direction is upward)`,
+['a','b','c','d','e'],1,
+[`لحظة الرمي (t = 0) السرعة <b>موجبة</b> (لفوق) وأكبر قيمة.`,`التسارع ثابت [[−g]] ← ميل الخط ثابت وسالب (خط مستقيم نازل).`,`السرعة تقل لين تصير صفر عند القمة، وبعدين تصير سالبة (يرجع لتحت) وتوصل [[−v0]] عند الأرض.`,`فنبحث عن خط مستقيم يبدأ موجب وينزل ويقطع المحور: الرسمة (b).`],
+[`غلط: خط أفقي موجب = سرعة ثابتة لفوق، يعني بدون تسارع. الجسم ما يرجع أبد.`,
+`صح: يبدأ موجب وينزل بميل ثابت ويقطع الصفر عند القمة.`,
+`غلط: خط أفقي سالب = سرعة ثابتة لتحت، ما يوصف رمية لفوق.`,
+`غلط: يبدأ من صفر ويزيد أول (كأن الجسم يتسارع لفوق من السكون)، بس المفروض يبدأ بسرعة كبيرة موجبة.`,
+`غلط: يبدأ سالب ثم يصعد، يعني الجسم يبدأ نازل ثم يتسارع لفوق. ما يوافق الرمية.`],
+{svg:'Q4'}),
+
+Q(`The position of a particle as a function of time is given by r = [(3t² − 2t) i − t³ j] m. Find the magnitude of its acceleration (in m/s²) at t = 3 s.`,
+['8.5','13.4','18.7','24.7'],2,
+[`التسارع = المشتقة الثانية للموقع:`,`$v = (6t − 2) i − 3t² j$`,`$a = 6 i − 6t j$`,`$عند t = 3:  a = 6 i − 18 j$`,`$|a| = √(6² + 18²) = √360 = 18.97 m/s²`,`أقرب خيار هو 18.7 (c).`],
+[`غلط: √(6² + 6²) = 8.5، يعني تسارع عند t = 1 s.`,
+`غلط: √(6² + 12²) = 13.4، يعني تسارع عند t = 2 s.`,
+`صح: أقرب خيار للقيمة 18.97.`,
+`غلط: √(6² + 24²) = 24.7، يعني تسارع عند t = 4 s.`],
+{warn:`القيمة المضبوطة √360 = 18.97 مو بالضبط 18.7. الخيار (c) هو الأقرب بين الخيارات، فاعتبره الجواب.`}),
+
+Q(`A particle initially was at rest at the origin, moves with a constant acceleration of (i − j) m/s². Find its coordinates (in m) after 3 s is:`,
+['2.0 i − 2 j','4.5 i − 4.5 j','8.0 i − 8.0 j','12.5 i − 12.5 j'],1,
+[`بدأ من السكون وتسارع ثابت:`,`$r = ½ a t² = ½ (i − j)(3)² = 4.5 i − 4.5 j`],
+[`غلط: هذي ½at² عند t = 2 s.`,
+`صح: ½ × 9 = 4.5 لكل مركبة.`,
+`غلط: هذي عند t = 4 s.`,
+`غلط: هذي عند t = 5 s.`]),
+
+Q(`A car travels around a flat circle of radius 0.25 km at a constant speed of 10 m/s. What is the car's acceleration?`,
+['0.4','0.9','1.6','2.5'],0,
+[`السرعة ثابتة، فالتسارع مركزي فقط. نحول نصف القطر: [[0.25 km = 250 m]]:`,`$a = v² / r = 100 / 250 = 0.4 m/s²`],
+[`صح: 100/250 = 0.4 m/s².`,
+`غلط: ما يطلع من v²/r.`,
+`غلط: ما يطلع من v²/r.`,
+`غلط: ما يطلع. (لو ما حولت km لـ m تطلع 400 مو 2.5.)`]),
+
+Q(`Two masses with similar mass of M = 4 kg are suspended by a combination of strings as shown. What is the tension force (in N) in string 2.`,
+['26.7','40.0','53.3','66.7'],2,
+[`ناخذ الكتلة اليسرى والعقدة (knot) اللي تربط الحبال 1 و 2 والكتلة. الحبل 1 زاويته 37° مع الأفق. نحلل:`,`$عمودي: T1 sin 37° = M g = 40  ←  T1 = 40 / 0.6 = 66.7 N`,`$أفقي: T2 = T1 cos 37° = 66.7 × 0.8 = 53.3 N`],
+[`غلط: ما يطلع من T1 cos 37°. (هو نصف الجواب تقريباً.)`,
+`غلط: 40 N هو وزن الكتلة (Mg) ومركبة T1 العمودية، مو T2.`,
+`صح: T2 = 53.3 N.`,
+`غلط: 66.7 N هو T1 (توتر الحبل 1)، والسؤال يبي الحبل 2.`],
+{svg:'Q8'}),
+
+Q(`Three masses are moving to the right on a frictionless surface as shown. If P = 4 N, what is the magnitude of the force (in N) exerted on block 1 by block 2?`,
+['8','6.4','4.8','3.2'],3,
+[`أول شي تسارع الثلاث كتل مع بعض (2 + 3 + 5 = 10 kg):`,`$a = P / (m1 + m2 + m3) = 4 / 10 = 0.4 m/s²`,`الكتلة 1 تدفع الكتلتين 2 و 3 (8 kg) للأمام، فقوة التلامس:`,`$F = (m2 + m3) a = 8 × 0.4 = 3.2 N`,`الكتلة 2 ترد على الكتلة 1 بنفس المقدار للخلف (نيوتن الثالث)، يعني 3.2 N.`,`تأكيد: على الكتلة 1: [[P − F = m1 a]] ← [[4 − 3.2 = 0.8 = 2 × 0.4 ✓]].`],
+[`غلط: 8 N أكبر من P = 4 N، ولو كان صح تصير القوة الصافية على الكتلة 1 سالبة.`,
+`غلط: 6.4 N أكبر من P = 4 N، مستحيل.`,
+`غلط: 4.8 N أكبر من P = 4 N، مستحيل.`,
+`صح: 8 × 0.4 = 3.2 N.`],
+{svg:'Q9'}),
+
+Q(`An object is placed 6 m from the center of a rotating, horizontal circular surface. If the object slips out of the circle when its speed is 5 m/s. What is the coefficient of static friction between the object and the surface?`,
+['0.50','0.42','0.36','0.28'],1,
+[`الاحتكاك السكوني هو القوة المركزية لحظة الانزلاق:`,`$μ m g = m v² / r  ←  μ = v² / (r g)`,`$μ = 25 / (6 × 10) = 0.417 ≈ 0.42`],
+[`غلط: μ = 0.50 تحتاج سرعة انزلاق √(0.5 × 6 × 10) = 5.5 m/s.`,
+`صح: 25/60 = 0.42.`,
+`غلط: μ = 0.36 تعني سرعة انزلاق 4.65 m/s.`,
+`غلط: μ = 0.28 تعني سرعة انزلاق 4.1 m/s.`]),
+
+Q(`A mass 2 kg is sliding down a rough incline with angle θ = 35° with constant velocity, as shown. Find the coefficient of kinetic friction between the block and the surface.`,
+['0.27','0.47','0.58','0.70'],3,
+[`سرعة ثابتة ← القوة الصافية = 0 على طول المستوى:`,`$m g sin θ = μ m g cos θ$`,`$μ = tan θ = tan 35° = 0.70$`],
+[`غلط: ما يطلع من tan 35°.`,
+`غلط: ما يطلع من tan 35°.`,
+`غلط: 0.58 قريب من sin 35° = 0.57، يعني استخدمت sin بدل tan.`,
+`صح: tan 35° = 0.70.`]),
+
+Q(`A force acting on an object varies with displacement as shown in the diagram. Find the work done (in J) by the force as the object moves from x = 0 to x = 6 m.`,
+['40','30','36','26'],2,
+[`الشغل = المساحة تحت المنحنى (فوق المحور +، تحته −):`,`$المساحة 1 (من 0 إلى 4، F = 12):  12 × 4 = +48 J`,`$المساحة 2 (من 4 إلى 6، F = −6):  (−6) × 2 = −12 J`,`$W = 48 − 12 = 36 J`],
+[`غلط: ما يطلع من 48 − 12.`,
+`غلط: ما يطلع من 48 − 12.`,
+`صح: 48 − 12 = 36 J.`,
+`غلط: ما يطلع من 48 − 12.`],
+{svg:'Q12'}),
+
+Q(`The two masses in the figure are released from rest. After the 3.0-kg mass has fallen 1.5 m, it is moving with a speed of 4 m/s. How much work is done (in J) during this time interval by the frictional force on the 2.0 kg mass?`,
+['−5.00','−6.98','−8.90','−10.80'],0,
+[`الكتلتين مربوطتين، فسرعتهم نفس الشي (4 m/s). نكتب work–energy للنظام كله:`,`$وزن الـ 3 kg يشتغل:  W_g = m g h = 3 (10)(1.5) = +45 J`,`$الطاقة الحركية النهائية:  KE = ½ (3 + 2)(4²) = 40 J`,`$W_g + W_f = KE  ←  45 + W_f = 40$`,`$W_f = −5 J`],
+[`صح: W_f = 40 − 45 = −5 J.`,
+`غلط: ما يطلع. لازم W_f = KE − mgh = 40 − 45.`,
+`غلط: ما يطلع من الطريقة الصحيحة.`,
+`غلط: ما يطلع من الطريقة الصحيحة.`],
+{svg:'Q13'}),
+
+Q(`A person pushes a 20 kg box with a force of 60 N for distance d = 8 m on horizontal rough floor as shown in the figure. The magnitude of the force of friction is 40 N. Find the work (in J) done on the box by the net force is:`,
+['80','120','160','200'],2,
+[`القوة الصافية بالاتجاه الأفقي = 60 − 40 = 20 N.`,`$W_net = F_net × d = 20 × 8 = 160 J`,`(شغل الدفع +480 J، شغل الاحتكاك −320 J، المجموع 160 J.)`],
+[`غلط: ما يطلع من 20 × 8.`,`غلط: ما يطلع من 20 × 8.`,
+`صح: 160 J.`,
+`غلط: ما يطلع من 20 × 8.`]),
+
+Q(`A 250 kg box is raised by a winch a vertical distance of 3.5 m. What is the power of the winch (in W) when raising the box for 1 s.`,
+['5000','6250','7500','8750'],3,
+[`الشغل = زيادة طاقة الوضع (يرفعه بدون تسارع):`,`$W = m g h = 250 × 10 × 3.5 = 8750 J`,`$P = W / t = 8750 / 1 = 8750 W`],
+[`غلط: 5000 تعني رفع 2 m فقط (250 × 10 × 2).`,
+`غلط: 6250 تعني رفع 2.5 m.`,
+`غلط: 7500 تعني رفع 3 m.`,
+`صح: 250 × 10 × 3.5 = 8750 W.`]),
+
+Q(`A 1 kg block slides from rest down the smooth track from a height h = 0.8 m, and comes to rest after compressing a spring a distance 0.15 m. Find the force constant k (in N/m) of the spring.`,
+['1600','711','400','256'],1,
+[`ما في احتكاك ← الطاقة محفوظة: طاقة الوضع تتحول كلها لطاقة النابض:`,`$m g h = ½ k x²$`,`$(1)(10)(0.8) = 8 J = ½ k (0.15)²$`,`$k = 2 × 8 / 0.0225 = 711 N/m`],
+[`غلط: k = 1600 تخزن ½(1600)(0.0225) = 18 J، أكثر من 8 J.`,
+`صح: k = 711 N/m.`,
+`غلط: k = 400 تخزن 4.5 J فقط.`,
+`غلط: k = 256 تخزن 2.9 J فقط.`],
+{svg:'Q16'}),
+
+Q(`Find the magnitude of the momentum (in kg·m/s) of a 6 kg mass moving with speed 36 m/s.`,
+['360','288','216','144'],2,
+[`$p = m v = 6 × 36 = 216 kg·m/s`],
+[`غلط: 360 = 10 × 36، يعني كتلة 10 kg.`,
+`غلط: 288 = 8 × 36، يعني كتلة 8 kg.`,
+`صح: 6 × 36 = 216.`,
+`غلط: 144 = 4 × 36، يعني كتلة 4 kg.`]),
+
+Q(`Two bodies of masses, m1 = 6 kg and m2 = 4 kg moves along the x-axis in the opposite directions with velocities v1 = 10 m/s and v2 = 5 m/s. They collide and stick together, as shown. Find their velocity (in m/s) after collision.`,
+['2','2.8','3.2','4'],3,
+[`اصطدام التحامي، الزخم محفوظ. نعتبر اتجاه v1 موجب (m2 عكسه فسرعتها سالبة):`,`$m1 v1 + m2 (−v2) = (m1 + m2) v$`,`$6(10) − 4(5) = 10 v  ←  40 = 10 v$`,`$v = 4 m/s (بنفس اتجاه m1)`],
+[`غلط: ما يطلع من الزخم 40 ÷ 10 كجم.`,
+`غلط: ما يطلع من 40 ÷ 10.`,
+`غلط: ما يطلع من 40 ÷ 10.`,
+`صح: 4 m/s.`]),
+
+Q(`A 2 kg ball with an initial velocity of (4i + 3j) m/s collides with a wall and rebounds with a velocity of (−4i + 3j) m/s. What is the impulse (in kg·m/s) exerted on the ball by the wall?`,
+['−16 i','−24 i','−32 i','−40 i'],0,
+[`الـ impulse = التغير بالزخم:`,`$J = m (v_f − v_i) = 2 [(−4i + 3j) − (4i + 3j)] = 2 (−8 i) = −16 i`,`مركبة j ما تغيرت (3 قبل و 3 بعد) فما في impulse عليها.`],
+[`صح: 2 × (−8) = −16 i.`,
+`غلط: ضربت Δv = −8 في 3 بدل 2.`,
+`غلط: ضربت Δv = −8 في 4 بدل 2.`,
+`غلط: ضربت Δv = −8 في 5 بدل 2.`]),
+
+Q(`A 2.0-kg object moving 6 m/s collides elastically with an 8.0-kg object that is initially at rest in a smooth surface. Determine the kinetic energy (in J) after this collision.`,
+['16','25','36','49'],2,
+[`الاصطدام <b>مرن</b> ← الطاقة الحركية الكلية محفوظة:`,`$KE_before = ½ (2)(6²) = 36 J  ←  KE_after = 36 J`,`تأكيد: [[v1' = (2−8)/10 × 6 = −3.6]] ← [[KE1 = 12.96]]، و [[v2' = 2(2)(6)/10 = 2.4]] ← [[KE2 = 23.04]]، والمجموع 36 J ✓.`],
+[`غلط: 16 J أقل من 36، يعني الطاقة ضاعت (مو مرن).`,
+`غلط: 25 J أقل من 36، الطاقة ما تضيع بالمرن.`,
+`صح: 36 J (محفوظة).`,
+`غلط: 49 J أكبر من الطاقة قبل الاصطدام، مستحيل.`]),
+
+Q(`A 10-g bullet moving at 1000 m/s strikes and passes through a 2.0-kg block initially at rest, as shown. The bullet emerges from the block with a speed of 500 m/s. To what maximum height (in m) will the block rise above its initial position?`,
+['0.80','0.60','0.45','0.30'],3,
+[`<b>الاصطدام (الزخم):</b> [[m_b = 0.01 kg]]`,`$0.01(1000) = 0.01(500) + 2 V  ←  10 = 5 + 2V  ←  V = 2.5 m/s`,`<b>الصعود (الطاقة):</b>`,`$½ V² = g h  ←  h = V² / 2g = 6.25 / 20 = 0.3125 m ≈ 0.30 m`],
+[`غلط: h = 0.80 تحتاج V = 4 m/s، والـ V الصحيحة 2.5 m/s.`,
+`غلط: h = 0.60 تحتاج V = 3.46 m/s.`,
+`غلط: h = 0.45 تحتاج V = 3 m/s.`,
+`صح: 0.3125 ≈ 0.30 m (أقرب خيار).`],
+{svg:'Q21',warn:`القيمة المضبوطة 0.3125 m والخيار 0.30 تقريب، فهو الأقرب.`}),
+
+Q(`The magnitude of the total electric field at point P in the figure is zero. What is the value of q1 (in nC) if q2 is 7 nC.`,
+['72','63','54','45'],1,
+[`الشحنتان موجبتان، والنقطة P بينهم، فالمجالين بإتجاهين متعاكسين ويلغون بعض عند P:`,`$k q1 / r1² = k q2 / r2²$`,`$q1 = q2 (r1 / r2)² = 7 × (0.6 / 0.2)² = 7 × 9 = 63 nC`],
+[`غلط: ما يطلع من 7 × 3².`,
+`صح: 7 × 9 = 63 nC.`,
+`غلط: ما يطلع من 7 × 3².`,
+`غلط: ما يطلع من 7 × 3². (لو استخدمت النسبة 3 بدل 3² تطلع 21.)`],
+{svg:'Q22'}),
+
+Q(`From the figure shown where two charges q1 = 11 nC and q2 = −4 nC are separated, determine the total electric potential (in V) at point A, where d = 6 m.`,
+['7.5','9','10.5','12'],2,
+[`الجهد (potential) كمية <b>scalar</b>: نجمع الجهود بإشاراتها، مو متجهات.`,`$V = k q1 / d + k q2 / d = k (q1 + q2) / d`,`$V = 9×10^9 (11 − 4)×10^−9 / 6 = 63 / 6 = 10.5 V`],
+[`غلط: ما يطلع من k(q1+q2)/d.`,`غلط: ما يطلع من k(q1+q2)/d.`,
+`صح: 10.5 V.`,
+`غلط: ما يطلع من k(q1+q2)/d. (لو جمعت المقادير بدون الإشارة تطلع 22.5 V.)`],
+{svg:'Q23'}),
+
+Q(`Two point charges lie along a straight line as shown where q1 = 6 µC, q2 = 1.5 µC and separated by distance d = 1 cm. Determine the magnitude of the electric force between the two charges.`,
+['50.6','90.0','202.5','810'],3,
+[`قانون كولوم، ونحول الوحدات: [[6 µC = 6×10^−6 C]] و [[1.5 µC = 1.5×10^−6 C]] و [[d = 0.01 m]]:`,`$F = k q1 q2 / d² = 9×10^9 × (6×10^−6)(1.5×10^−6) / (0.01)²`,`$F = 9×10^9 × 9×10^−12 / 10^−4 = 0.081 / 10^−4 = 810 N`],
+[`غلط: 50.6 تطلع لو d = 4 cm (810/16).`,
+`غلط: 90 تطلع لو d = 3 cm (810/9).`,
+`غلط: 202.5 تطلع لو d = 2 cm (810/4).`,
+`صح: 810 N (d = 1 cm).`],
+{svg:'Q24'}),
+];
+
+const F23=[
+Q(`An object is moving at 40 m/s slows down at a constant acceleration of (−5 m/s²). The time needed for the object to stop (in s) is:`,
+['6','7','8','9'],2,
+[`يوقف يعني السرعة النهائية صفر:`,`$v = v0 + a t  ←  0 = 40 − 5 t$`,`$t = 40 / 5 = 8 s$`],
+[`غلط: عند t = 6 تكون السرعة 40 − 30 = 10 m/s، للحين يمشي.`,
+`غلط: عند t = 7 تكون السرعة 5 m/s، للحين يمشي.`,
+`صح: 40 − 5(8) = 0.`,
+`غلط: عند t = 9 تكون السرعة −5 m/s، يعني وقف ورجع.`]),
+
+Q(`A particle is moving in a straight line, its position is given by the function x = 2t² + 5t + 10, where t is in seconds and x is in meters. What is its instantaneous velocity in (m/s) at t = 2 s is:`,
+['13','17','21','25'],0,
+[`السرعة اللحظية = مشتقة الموقع:`,`$v = dx/dt = 4t + 5$`,`$v(2) = 4(2) + 5 = 13 m/s$`],
+[`صح: 4(2) + 5 = 13 m/s.`,
+`غلط: 17 هي السرعة عند t = 3 s (4×3 + 5).`,
+`غلط: 21 هي السرعة عند t = 4 s.`,
+`غلط: 25 هي السرعة عند t = 5 s.`]),
+
+Q(`A stone dropped from rest from the top of a building 125 m high. What is the magnitude of the velocity of the stone when it hits the ground (in m/s)?`,
+['30','40','50','60','(blank)'],2,
+[`ساقط من السكون:`,`$v² = 2 g h = 2 (10)(125) = 2500$`,`$v = √2500 = 50 m/s$`],
+[`غلط: 30 m/s تكفي لسقوط 45 m فقط (v²/2g = 900/20).`,
+`غلط: 40 m/s تكفي لسقوط 80 m فقط.`,
+`صح: 50 m/s.`,
+`غلط: 60 m/s تحتاج 180 m.`,
+`الخيار e فاضي بالورقة (ما فيه قيمة)، فما هو الجواب.`],
+{warn:`الخيار (e) بالورقة فاضي، يمكن غلطة طباعة.`}),
+
+Q(`A particle is moving along a straight line as described by the velocity-time graph shown below. The velocity between (t = 2 s to t = 8 s) can be described as:`,
+['Decreasing velocity with constant acceleration','Increasing velocity with constant acceleration','Decreasing velocity with varying acceleration','Constant velocity','None of the above'],3,
+[`بالرسمة، بين 2 و 8 ثواني الخط <b>أفقي</b>: السرعة ما تتغير ← <b>constant velocity</b> (التسارع = ميل الخط = صفر).`,`قبل t = 2 s السرعة تزيد، وبعد t = 8 s تنقص.`],
+[`غلط: السرعة تنقص بس بعد t = 8 s، مو بين 2 و 8.`,
+`غلط: السرعة تزيد بس قبل t = 2 s.`,
+`غلط: ما في تناقص هنا، والتسارع ثابت صفر.`,
+`صح: خط أفقي ← v ثابتة.`,
+`غلط: الخيار d يوصف الفترة بالضبط.`],
+{img:'fig/s4.png'}),
+
+Q(`A car travels a displacement of Δr = 4i + 3j m in a total time of 6 s. What is the magnitude of the car's average velocity in (m/s)?`,
+['1.67','1.25','1','0.83'],3,
+[`<b>Average velocity</b> = الإزاحة ÷ الزمن:`,`$|Δr| = √(4² + 3²) = 5 m$`,`$|v_avg| = 5 / 6 = 0.83 m/s$`],
+[`غلط: ما يطلع من 5/6. (1.67 = 5/3 يعني استخدمت زمن 3 s بالغلط.)`,
+`غلط: ما يطلع من 5/6. (1.25 = 5/4 يعني زمن 4 s.)`,
+`غلط: ما يطلع من 5/6.`,
+`صح: 5/6 = 0.83 m/s.`]),
+
+Q(`A projectile is fired horizontally into the air from the top of a 180 m cliff. Its initial velocity is 7 m/s. Where does the projectile land (x) in (m)?`,
+['36','42','48','54'],1,
+[`<b>العمودي</b> (سقوط حر من السكون): [[−180 = −½ g t²]]`,`$t = √(2 × 180 / 10) = √36 = 6 s$`,`<b>الأفقي</b> (سرعة ثابتة):`,`$x = v0 t = 7 × 6 = 42 m$`],
+[`غلط: 36 = 6 × 6، يعني سرعة أفقية 6 m/s مو 7.`,
+`صح: 7 × 6 = 42 m.`,
+`غلط: 48 = 8 × 6، يعني سرعة 8 m/s.`,
+`غلط: 54 = 9 × 6، يعني سرعة 9 m/s.`],
+{img:'fig/s6.png',warn:`بالنسخة الممسوحة الخيار c) 48 مظلل، لكن الحل المكتوب بخط اليد على نفس الورقة يعطي 42 (وهو الصح). التظليل غلط.`}),
+
+Q(`A projectile is fired with an angle of 37° above horizontal. If it reaches its maximum height in a time period of 2.4 s. What is its initial velocity in (m/s)?`,
+['20','30','40','50'],2,
+[`عند أعلى نقطة: [[v_y = 0]]، فالزمن للقمة:`,`$t = v0 sin θ / g  ←  v0 = g t / sin 37° = (10)(2.4) / 0.6 = 40 m/s$`],
+[`غلط: v0 = 20 يعطي زمن القمة 12/10 = 1.2 s.`,
+`غلط: v0 = 30 يعطي زمن القمة 18/10 = 1.8 s.`,
+`صح: 40 × 0.6 / 10 = 2.4 s.`,
+`غلط: v0 = 50 يعطي زمن القمة 30/10 = 3.0 s.`]),
+
+Q(`A ball is thrown horizontally from the top of a building as shown. What is the ball's initial velocity?`,
+['30.2','26.4','22.7','18.9'],1,
+[`<b>العمودي</b>: [[35 = ½ g t²]] ← [[t = √(2×35/10) = √7 = 2.646 s]]`,`<b>الأفقي</b>: [[70 = v0 t]]`,`$v0 = 70 / 2.646 = 26.5 ≈ 26.4 m/s$`],
+[`غلط: v0 = 30.2 يعطي مدى 30.2 × 2.646 = 79.9 m بدل 70.`,
+`صح: أقرب خيار للقيمة 26.5 m/s.`,
+`غلط: v0 = 22.7 يعطي مدى 60.1 m.`,
+`غلط: v0 = 18.9 يعطي مدى 50 m.`],
+{img:'fig/s8.png'}),
+
+Q(`Two identical strings making an angle of θ = 37° with respect to the vertical support of a block of mass m = 15 kg. What is the tension in string 1?`,
+['93.8 N','125 N','156.3 N','187.5 N'],0,
+[`الجسم ساكن، والحبلين متماثلين ← [[T1 = T2 = T]] (من التوازن الأفقي).`,`الوزن: [[W = 15 × 10 = 150 N]]. التوازن العمودي (الزاوية مع العمودي θ = 37°):`,`$2 T cos 37° = 150$`,`$T = 150 / (2 × 0.8) = 93.75 ≈ 93.8 N$`],
+[`صح: 150 / 1.6 = 93.75 N.`,
+`غلط: 125 يطلع لو استخدمت sin 37° = 0.6 بدل cos 37° (150 / 1.2). الزاوية مقاسة من العمودي فالمركبة العمودية cos.`,
+`غلط: 156.3 يطلع من 150 / (2 × 0.6 × 0.8)، يعني ضربت sin و cos مع بعض.`,
+`غلط: 187.5 = 150 / 0.8، يعني نسيت إن فيه حبلين يشيلون الوزن (حطيت حبل واحد).`],
+{img:'fig/s9.png'}),
+
+Q(`A block of mass m = 3 kg is hanged by a rope on an elevator that moving down with an acceleration of 2 m/s². What is the tension force in the rope (in N)?`,
+['16','24','32','40'],1,
+[`نختار لتحت موجب (اتجاه التسارع):`,`$m g − T = m a$`,`$T = m (g − a) = 3 (10 − 2) = 24 N$`,`التوتر أقل من الوزن (30 N) لأن الأسانسير يتسارع لتحت.`],
+[`غلط: T = 16 يعني تسارع لتحت 4.67 m/s² بدل 2.`,
+`صح: 3 × 8 = 24 N.`,
+`غلط: T = 32 أكبر من الوزن (30 N)، يصير لو الأسانسير يتسارع لفوق (0.67 m/s²).`,
+`غلط: T = 40 أكبر من الوزن، يعني تسارع لفوق 3.3 m/s².`],
+{img:'fig/s10.png'}),
+
+Q(`A block of mass m = 5 kg is sliding down on a frictionless incline with an angle of θ = 53. What is the normal force (in N) on the block?`,
+['12','18','24','30'],3,
+[`على المستوى المائل، القوة العمودية تعادل مركبة الوزن العمودية على السطح:`,`$N = m g cos θ = 5 (10) cos 53° = 50 × 0.6 = 30 N$`,`(مركبة الوزن الموازية للمستوى [[mg sin 53° = 40 N]] هي اللي تسحب الجسم لتحت، مو N.)`],
+[`غلط: ما يطلع من mg cos 53°.`,`غلط: ما يطلع من mg cos 53°.`,`غلط: ما يطلع من mg cos 53°.`,
+`صح: 50 × 0.6 = 30 N.`],
+{img:'fig/s11.png'}),
+
+Q(`In the system shown, a block of m1 = 4 kg is attached to another block of m2 = 4 kg that sliding up a rough incline. If the system is moving with a constant velocity what is the coefficient of kinetic friction between the surface and m2?`,
+['0.19','0.34','0.50','0.66'],2,
+[`سرعة ثابتة ← القوة الصافية على كل كتلة = صفر.`,`الكتلة المعلقة m1 (تنزل): [[T = m1 g = 40 N]]`,`الكتلة m2 على المستوى (تصعد): [[T = m2 g sin 37° + μ m2 g cos 37°]]`,`$40 = 4(10)(0.6) + μ (4)(10)(0.8) = 24 + 32 μ$`,`$μ = 16 / 32 = 0.50$`],
+[`غلط: μ = 0.19 يعطي احتكاك 6.1 N، فتبقى قوة صافية 9.9 N والنظام يتسارع (مو سرعة ثابتة).`,
+`غلط: μ = 0.34 يعطي احتكاك 10.9 N، فتبقى قوة صافية 5.1 N.`,
+`صح: احتكاك 16 N يوازن بالضبط.`,
+`غلط: μ = 0.66 يعطي احتكاك 21.1 N، أكبر من اللازم (النظام يتباطأ).`],
+{img:'fig/s12.png'}),
+
+Q(`Two masses m1 = 1 kg and m2 = 4 kg are connected by a string on a frictionless horizontal surface. A force of magnitude F = 15 N is exerted on mass m1, and the system moves as shown. Determine the tension in the string?`,
+['4','8','12','16'],2,
+[`أول شي تسارع النظام كله:`,`$a = F / (m1 + m2) = 15 / 5 = 3 m/s²$`,`الحبل هو اللي يسحب m2 (الوحيدة اللي تحركها):`,`$T = m2 a = 4 × 3 = 12 N$`,`تأكيد من m1: [[F − T = m1 a]] ← [[15 − 12 = 3 = 1 × 3 ✓]].`],
+[`غلط: T = 4 يعني تسارع m2 هو 1 m/s²، بس تسارع النظام 3.`,
+`غلط: T = 8 يعني تسارع 2 m/s².`,
+`صح: T = 12 N.`,
+`غلط: T = 16 أكبر من القوة الخارجية 15 N، ومستحيل لأن T = F − m1a أقل من F.`],
+{img:'fig/s13.png'}),
+
+Q(`Two identical balls are attached to two ropes and rotating in a vertical circle with the same speed as shown. Which ball has the larger amount of force acting on it?`,
+['ball 1','both','ball 2','no enough information'],2,
+[`نفس السرعة، فالقوة (الصافية) اللي تبقي الكرة بالدائرة هي القوة المركزية:`,`$F = m v² / r$`,`الكتلة نفسها (identical) والسرعة نفسها، فالقوة تزيد لما يصغر r. Ball 2 على الدائرة الصغيرة ← قوتها أكبر.`],
+[`غلط: Ball 1 على الدائرة الأكبر (r أكبر) فقوتها mv²/r أصغر.`,
+`غلط: القوتين متساويتين بس لو r نفسه.`,
+`صح: r أصغر ← F أكبر.`,
+`غلط: المعلومات كافية (نفس m ونفس v، و r واضح من الرسمة).`],
+{img:'fig/s14.png',warn:`السؤال يقصد القوة الصافية (القوة المركزية mv²/r). لو قصدوا قوة التوتر لحالها تتغير حسب موقع الكرة.`}),
+
+Q(`A force is given by Fx = 9x² is applied on a block. What is the work done (in J) by this force on the block when it moves from x = 0 to x = 5 m.`,
+['24','81','192','375'],3,
+[`القوة تتغير مع x، فالشغل = تكامل:`,`$W = ∫ 9 x² dx = 3 x³$`,`$W = 3 (5)³ − 0 = 3 × 125 = 375 J$`],
+[`غلط: 24 = 3 × 2³، يعني حطيت الحد الأعلى x = 2.`,
+`غلط: 81 = 3 × 3³، يعني الحد الأعلى x = 3.`,
+`غلط: 192 = 3 × 4³، يعني الحد الأعلى x = 4.`,
+`صح: 3 × 5³ = 375 J.`]),
+
+Q(`A force is applied on a block and varied as shown in the graph. What is the work done (in J) by this force from x = 3 to x = 7 m.`,
+['56','36','46','24'],3,
+[`الشغل = المساحة تحت المنحنى بين x = 3 و x = 7.`,`بين 3 و 7 الخط أفقي عند F = 6 N ← مستطيل:`,`$W = 6 × (7 − 3) = 24 J$`],
+[`غلط: ما يطلع من مساحة المنطقة المطلوبة.`,
+`غلط: 36 J هي مساحة الشكل كله من x = 1 إلى x = 9 (6 + 24 + 6)، مو من 3 إلى 7.`,
+`غلط: ما يطلع من المساحة.`,
+`صح: 6 × 4 = 24 J.`],
+{img:'fig/s16.png'}),
+
+Q(`A man with mass 80 kg runs up the stairs a vertical distance h = 7 m from the ground. What is his gravitational potential energy (in J).`,
+['4800','5600','6400','7200'],1,
+[`$U = m g h = 80 × 10 × 7 = 5600 J$`],
+[`غلط: 4800 = 80 × 10 × 6، يعني h = 6 m.`,
+`صح: 5600 J.`,
+`غلط: 6400 = 80 × 10 × 8، يعني h = 8 m.`,
+`غلط: 7200 = 80 × 10 × 9، يعني h = 9 m.`],
+{img:'fig/s17.png'}),
+
+Q(`A body of mass 2 kg is released from rest at point A (h0 = 4 m) and slides on a smooth curved track to B and then pass by a rough track with μk = 0.2, until it stops at C, as shown. What is the distance (d), in (m), reached by the body on the rough track (between point B and C)?`,
+['5.0','10','15','20'],3,
+[`الجزء المنحني أملس، والاحتكاك فقط على الجزء المستقيم BC. الجسم يبدأ ويوقف بسرعة صفر، فكل طاقة الوضع تضيع بالاحتكاك:`,`$m g h0 = μ m g d$`,`$d = h0 / μ = 4 / 0.2 = 20 m`,`الكتلة m تروح من الطرفين، فما نحتاجها.`],
+[`غلط: d = 5 يعني μ = 0.8 مو 0.2.`,
+`غلط: d = 10 يعني μ = 0.4.`,
+`غلط: d = 15 يعني μ = 0.27.`,
+`صح: 4/0.2 = 20 m.`],
+{img:'fig/s18.png'}),
+
+Q(`A mass of 2 kg is sliding on a frictionless horizontal surface with a speed of v. If the mass encounters a spring with spring constant k = 10000 N/m. If the maximum compression is x = 0.1 m, then what is the block's initial speed (in m/s)?`,
+['7.1','5.0','3.8','2.9'],0,
+[`السطح أملس ← الطاقة الحركية كلها تتحول لطاقة نابض عند أقصى انضغاط:`,`$½ m v² = ½ k x²$`,`$v = x √(k/m) = 0.1 × √(10000/2) = 0.1 × 70.7 = 7.07 ≈ 7.1 m/s$`],
+[`صح: 7.07 m/s.`,
+`غلط: v = 5 يعطي KE = 25 J، والنابض مخزن 50 J.`,
+`غلط: v = 3.8 يعطي KE ≈ 14.4 J.`,
+`غلط: v = 2.9 يعطي KE ≈ 8.4 J.`],
+{img:'fig/s19.png'}),
+
+Q(`The blocks shown in the figure are released from rest with a spring. The pulley and the surface are frictionless, the spring constant is k = 400 N/m and the two blocks have equal masses of m = 6 kg. What is the maximum extension (in m) of spring after the system is released.`,
+['0.30','0.35','0.40','0.45'],0,
+[`الكتلة المعلقة تنزل مسافة d وبنفس الوقت النابض يتمدد d. عند أقصى تمدد السرعة صفر لحظياً ← كل طاقة الوضع اللي ضاعت راحت للنابض:`,`$m g d = ½ k d²$`,`$d = 2 m g / k = 2 (6)(10) / 400 = 0.30 m$`,`(مو 0.15 = mg/k، هذي نقطة التوازن، والكتلة تتجاوزها بسبب السرعة.)`],
+[`صح: mgd = 18 J = ½(400)(0.3)² ✓.`,
+`غلط: عند 0.35 طاقة النابض 24.5 J بس الطاقة المفقودة mgd = 21 J.`,
+`غلط: عند 0.40: النابض 32 J مقابل mgd = 24 J.`,
+`غلط: عند 0.45: النابض 40.5 J مقابل mgd = 27 J.`],
+{img:'fig/s20.png'}),
+
+Q(`A 0.4 kg ball strikes a wall with a speed of v1 = 10 m/s and bounces off with a speed of v2 = 6 m/s. If the ball is in contact with the wall for 0.02 seconds, what is the magnitude of the exerted force (in N) on the ball by the wall?`,
+['160','240','320','400'],2,
+[`الكرة ترجع بالاتجاه المعاكس، فالتغير بالسرعة مجموع السرعتين:`,`$Δp = m (v2 − v1) = 0.4 (6 − (−10)) = 0.4 × 16 = 6.4 kg·m/s$`,`$F = Δp / Δt = 6.4 / 0.02 = 320 N$`],
+[`غلط: 160 يطلع لو استخدمت متوسط السرعتين (8 m/s) بدل مجموعهم.`,
+`غلط: ما يطلع من Δp = 6.4.`,
+`صح: 320 N.`,
+`غلط: 400 يطلع لو استخدمت السرعة الأولى بس (0.4 × 10 / 0.02)، يعني تجاهلت الارتداد.`],
+{img:'fig/s21.png'}),
+
+Q(`A small mass m1 = 2 kg moving along the +x-axis with velocity 5 m/s collides elastically with a similar mass m2 = m1 moving with the same velocity in the opposite direction. The total kinetic energy (in J) of the two masses after collision is:`,
+['72','50','32','18'],1,
+[`الاصطدام <b>مرن (elastic)</b> ← الطاقة الحركية محفوظة. نحسبها قبل الاصطدام:`,`$KE = ½(2)(5²) + ½(2)(5²) = 25 + 25 = 50 J$`,`(الكتلتين متساويتين، فتتبادلان السرعتين وترجعان، والطاقة تبقى 50 J.)`],
+[`غلط: 72 J أكبر من الطاقة قبل الاصطدام، والطاقة ما تزيد.`,
+`صح: 50 J (محفوظة).`,
+`غلط: 32 J معناه الطاقة ضاعت، وهذا inelastic مو مرن.`,
+`غلط: 18 J معناه الطاقة ضاعت، مو مرن.`]),
+
+Q(`An arrow of mass m = 50 g and velocity 150 m/s enters through a target of mass M = 5 kg at rest. The arrow emerges from the other side of the target with velocity 100 m/s. Determine the final velocity of the target M (in m/s).`,
+['0.3','0.4','0.5','0.6'],2,
+[`الزخم محفوظ. [[m = 50 g = 0.05 kg]]:`,`$m v_i = m v_f + M V$`,`$0.05(150) = 0.05(100) + 5 V$`,`$7.5 = 5 + 5 V  ←  V = 0.5 m/s$`],
+[`غلط: V = 0.3 يعطي زخم نهائي 5 + 1.5 = 6.5 بدل 7.5.`,
+`غلط: V = 0.4 يعطي 5 + 2 = 7.0 بدل 7.5.`,
+`صح: 5 + 2.5 = 7.5 ✓.`,
+`غلط: V = 0.6 يعطي 5 + 3 = 8.0 بدل 7.5.`],
+{img:'fig/s23.png'}),
+
+Q(`A block of mass m = 1 kg is released from rest from point A which is at height of h = 3 m and goes through a smooth track to a smooth circular loop of radius r = 1 m. What is the normal force (in N) of the car at point B?`,
+['10','20','30','40'],0,
+[`النقطة B هي <b>أعلى</b> نقطة بالدائرة، ارتفاعها [[2r = 2 m]] عن الأرض.`,`الطاقة محفوظة (أملس): [[m g h = m g (2r) + ½ m v²]]`,`$v² = 2 g (h − 2r) = 2 (10)(3 − 2) = 20 m²/s²$`,`عند القمة الوزن والـ normal كلهم لتحت (نحو المركز):`,`$N + m g = m v² / r  ←  N = (1)(20)/1 − 10 = 10 N$`],
+[`صح: N = 20 − 10 = 10 N.`,
+`غلط: 20 N هي mv²/r بس، نسيت تطرح الوزن mg.`,
+`غلط: 30 N تطلع لو اعتبرت ارتفاع B يساوي r بدل 2r (v² = 40) وطرحت الوزن.`,
+`غلط: 40 N تطلع بنفس خطأ الارتفاع (v² = 40) ونسيان طرح الوزن.`],
+{img:'fig/s24.png'}),
+];
+
+const F24=[
+Q(`The position-time diagram of an object moving along x-axis is shown. The speed (in m/s) of the object at t = 1 s is:`,
+['1','−4','2','−3','zero'],0,
+[`السرعة اللحظية = ميل خط x–t. الخط مستقيم، فالميل ثابت:`,`$slope = (0 − 6) / (6 − 0) = −1 m/s`,`الـ velocity = −1 m/s (يتحرك باتجاه سالب)، والـ <b>speed</b> هو المقدار فقط: 1 m/s.`],
+[`صح: |−1| = 1 m/s.`,
+`غلط: السرعة (speed) ما تكون سالبة أبداً، وكمان الميل مو −4.`,
+`غلط: 2 m هو موقع الجسم عند t = 4 s (قريت الموقع بدل الميل).`,
+`غلط: speed ما تكون سالبة، و3 هو موقع الجسم عند t = 3 s مو الميل.`,
+`غلط: الصفر يطلع لو الخط أفقي (الجسم واقف)، بس الخط هنا ينزل من 6 إلى 0.`],
+{img:'fig/d1.png'}),
+
+Q(`A dog running at a constant velocity of 10 m/s is 25 m behind a cat moving at a constant velocity of 5 m/s. The time (in s) it takes the dog to catch the cat is:`,
+['7','6','5','4','3'],2,
+[`نكتب موقع كل واحد (نحط الكلب عند x = 0):`,`$x_dog = 10 t ,   x_cat = 25 + 5 t`,`يلحقها لما يتساوون: [[10t = 25 + 5t]] ← [[5t = 25]] ← [[t = 5 s]].`,`أو بالسرعة النسبية: الكلب يقرّب 5 m/s، والمسافة 25 m ← 25/5 = 5 s.`],
+[`غلط: عند t = 7 يكون الكلب عند 70 m والقطة عند 60 m، يعني الكلب سبقها من زمان.`,
+`غلط: عند t = 6 الكلب 60 m والقطة 55 m، يعني لحقها قبل.`,
+`صح: عند t = 5 الاثنين عند 50 m.`,
+`غلط: عند t = 4 الكلب 40 m والقطة 45 m، للحين وراها.`,
+`غلط: عند t = 3 الكلب 30 m والقطة 40 m، للحين بعيد عنها.`]),
+
+Q(`Which among the following statements is wrong for one dimensional motion?`,
+['The average velocity of an object will equal the instantaneous velocity when the acceleration is zero.','The position-time diagram will always be a straight line when instantaneous velocity is constant.','The velocity-time diagram for an object’s motion is a straight line when acceleration is constant.','When an object is thrown upward and reaches its maximum height, velocity and acceleration are both zero.','The distance travelled downward by a free-falling body will increase each second.'],3,
+[`السؤال يبي العبارة <b>الغلط</b>، فنفحص كل وحدة:`,`(a) صح: لما a = 0 تكون v ثابتة فالمتوسط = اللحظي.`,`(b) صح: v ثابتة تعني ميل x–t ثابت، يعني خط مستقيم.`,`(c) صح: [[v = v0 + at]] علاقة خطية، فالخط مستقيم.`,`(d) <b>غلط</b>: عند أعلى نقطة v = 0 لكن التسارع g = 10 m/s² لتحت (الجاذبية ما تختفي). لو كان التسارع صفر الجسم ما كان رجع ينزل.`,`(e) صح: المسافات بالثواني المتتالية 5، 15، 25 ... m تزيد.`],
+[`مو الجواب: هالعبارة صحيحة.`,`مو الجواب: هالعبارة صحيحة.`,`مو الجواب: هالعبارة صحيحة.`,
+`الجواب: عند القمة v = 0 فقط، أما a = g = 10 m/s² (مو صفر).`,
+`مو الجواب: هالعبارة صحيحة، لأن السرعة تزيد فالمسافة بكل ثانية أكبر.`]),
+
+Q(`A particle starts from the origin with an initial velocity vi = (4i − 3j) m/s, and moves in the xy-plane with constant acceleration of a = (i − 2j) m/s². The speed (in m/s) of the particle at time t = 6 s is:`,
+['9.2','11.4','13.6','15.8','18.0'],4,
+[`نحسب مركبات السرعة بعد 6 ثواني:`,`$vx = 4 + (1)(6) = 10 m/s`,`$vy = −3 + (−2)(6) = −15 m/s`,`$speed = √(10² + (−15)²) = √325 = 18.03 ≈ 18.0 m/s`],
+[`غلط: ما يطلع من المركبتين (10 و −15).`,`غلط: ما يطلع من المركبتين الصحيحتين.`,`غلط: ما يطلع من المركبتين الصحيحتين.`,`غلط: ما يطلع من المركبتين الصحيحتين.`,
+`صح: √(100 + 225) = 18.0 m/s.`]),
+
+Q(`A ball is thrown with an initial velocity of v0 = 10 m/s at an angle θ = 53°, from the top of a building of height h = 20 m. The vertical displacement (in m) of the ball when it hits the ground is:`,
+['20','−20','23.2','3.2','−23.2'],1,
+[`<b>Displacement</b> يعني الموقع النهائي − الموقع الابتدائي، ما يهم المسار.`,`الكرة تبدأ على ارتفاع 20 m وتنتهي عند الأرض (y = 0)، فهي نزلت 20 m صافي:`,`$Δy = 0 − 20 = −20 m`,`السرعة والزاوية ما يأثرون على الإزاحة العمودية الصافية.`],
+[`غلط: المقدار صح بس الإشارة غلط، الأرض تحت نقطة البداية فالإزاحة سالبة.`,
+`صح: Δy = −20 m.`,
+`غلط: 23.2 m هو أقصى ارتفاع عن الأرض (20 + 3.2)، مو الإزاحة.`,
+`غلط: 3.2 m هو الارتفاع اللي تصعده الكرة فوق سطح البناية (v0y²/2g = 8²/20).`,
+`غلط: خلطت أقصى ارتفاع عن الأرض (23.2) مع الإزاحة.`]),
+
+Q(`A ball is thrown from a building with an initial velocity of 8 m/s at an angle of 37° below the horizontal as shown in the figure. If it strikes the ground 5 s later, then the height (in m) of the building is:`,
+['29.6','59.4','99.2','149','208.8'],3,
+[`مركبة السرعة العمودية الابتدائية (لتحت): [[v0y = 8 sin 37° = 4.8 m/s]]`,`نتجه لتحت، فالإزاحة العمودية = الارتفاع h:`,`$h = v0y t + ½ g t² = (4.8)(5) + ½(10)(5²)`,`$h = 24 + 125 = 149 m`],
+[`غلط: ما يطلع. لاحظ إن جزء السقوط الحر وحده ½gt² = 125 m، أكبر من هالرقم.`,
+`غلط: أقل من 125 m (السقوط الحر لحاله)، فمستحيل.`,
+`غلط: ما يطلع من الصيغة الصحيحة.`,
+`صح: 24 + 125 = 149 m.`,
+`غلط: ما يطلع من الصيغة الصحيحة (الفرق عن 149 كبير).`],
+{img:'fig/d6.png'}),
+
+Q(`A pendulum with a cord of length ℓ = 1 m swings in a vertical plane. When the pendulum is in the horizontal positions at θ = 90° its speed is 5 m/s. The magnitude of the total acceleration (in m/s²) for this position is:`,
+['26.9','28.8','30.8','32.9','35.1'],0,
+[`فيه تسارعين متعامدين:`,`$a_r = v² / ℓ = 25 / 1 = 25 m/s²   (نحو المركز)`,`الجاذبية عند الوضع الأفقي مماسية بالكامل، فالتسارع المماسي:`,`$a_t = g = 10 m/s²`,`$a = √(a_r² + a_t²) = √(625 + 100) = 26.9 m/s²`],
+[`صح: √725 = 26.9 m/s².`,
+`غلط: ما يطلع من √(a_r² + a_t²).`,
+`غلط: ما يطلع من الصيغة الصحيحة.`,
+`غلط: ما يطلع من الصيغة الصحيحة.`,
+`غلط: 35 = 25 + 10 جمعتهم جمع عادي. بس التسارعين متعامدين فنجمعهم بفيثاغورس.`],
+{img:'fig/d7.png'}),
+
+Q(`A 6 kg object undergoes an acceleration given by a = (0.3i + 0.4j) m/s². The magnitude of the resultant force (in N) acting on the object is:`,
+['1','2','3','4','5'],2,
+[`$|a| = √(0.3² + 0.4²) = 0.5 m/s²`,`$F = m a = 6 × 0.5 = 3 N`,`أو بالمركبات: [[F = (1.8 i + 2.4 j)]] ← [[√(1.8² + 2.4²) = 3.0]].`],
+[`غلط: ما يطلع من F = m|a|.`,`غلط: ما يطلع من F = m|a|.`,
+`صح: 6 × 0.5 = 3 N.`,
+`غلط: ما يطلع، 6 × 0.4 = 2.4 N بس مركبة y لحالها.`,
+`غلط: ما يطلع من F = m|a|.`]),
+
+Q(`A rubber ball is dropped onto the floor. What force causes the ball to bounce?`,
+['gravity','air resistance','friction','gravity, friction and air resistance','reaction force of the floor'],4,
+[`الكرة تنط لفوق، فلازم قوة تدفعها لفوق. الكرة تضغط على الأرض لتحت، والأرض ترد عليها بنفس المقدار لفوق (قانون نيوتن الثالث): هذي <b>normal / reaction force</b> من الأرض.`],
+[`غلط: الجاذبية تسحب لتحت، هي سبب السقوط مو النطة.`,
+`غلط: مقاومة الهواء تعاكس الحركة وصغيرة، وما تدفع الكرة لفوق.`,
+`غلط: الاحتكاك قوة مماسية للسطح، مو عمودية لفوق.`,
+`غلط: ولا وحدة من هالثلاث تدفع لفوق، فمجموعهم ما يسبب النطة.`,
+`صح: قوة رد فعل الأرض لفوق.`]),
+
+Q(`A man with a mass of 70 kg is standing on a weight scale in an elevator. If the elevator is moving downward with an acceleration of 2 m/s², then the reading on the scale (in N) is:`,
+['560','640','720','800','880'],0,
+[`نختار الاتجاه لتحت موجب (اتجاه التسارع):`,`$m g − N = m a`,`$N = m (g − a) = 70 (10 − 2) = 560 N`,`القراءة أقل من الوزن الحقيقي (700 N) لأن الأسانسير يتسارع لتحت.`],
+[`صح: N = 70 × 8 = 560 N.`,
+`غلط: هالقراءة تعني تسارع لتحت 0.86 m/s² بس، والمعطى 2.`,
+`غلط: أكبر من الوزن 700 N، وهذا يصير لو الأسانسير يتسارع لفوق.`,
+`غلط: أكبر من 700 N، يصير مع تسارع لفوق.`,
+`غلط: أكبر من 700 N. (تسارع 2 لفوق يعطي 840 N.)`]),
+
+Q(`An 18 gram bullet hits a fixed target at a speed of 280 m/s and penetrates 21 cm into it. What is the magnitude (in N) of the stopping force acting on the bullet? Assume the stopping force is constant.`,
+['2240','2800','3360','3920','4480'],2,
+[`نحول الوحدات: [[m = 0.018 kg]] و [[d = 0.21 m]].`,`الشغل اللي تسويه قوة الإيقاف = الطاقة الحركية اللي ضاعت:`,`$F d = ½ m v²`,`$F = ½ (0.018)(280)² / 0.21 = 705.6 / 0.21 = 3360 N`],
+[`غلط: F×0.21 = 470 J فقط، بس الطاقة الحركية 705.6 J.`,
+`غلط: F×0.21 = 588 J فقط (أقل من 705.6 J).`,
+`صح: 705.6 / 0.21 = 3360 N.`,
+`غلط: F×0.21 = 823 J (أكثر من الطاقة الحركية).`,
+`غلط: F×0.21 = 941 J (أكثر من الطاقة الحركية).`]),
+
+Q(`An 8 kg object hangs from a cord over a frictionless pulley, connected to a 5 kg block on a table. If the coefficient of kinetic friction is 0.300, then the system's acceleration (in m/s²) is:`,
+['5.5','5.0','4.5','4.0','3.5'],1,
+[`النظام كله يتحرك بنفس التسارع a. القوة المحركة: وزن الـ 8 kg. القوة المعاكسة: احتكاك الـ 5 kg:`,`$m2 g − μ m1 g = (m1 + m2) a`,`$80 − 0.3 (5)(10) = 13 a`,`$80 − 15 = 13 a  ←  a = 65 / 13 = 5.0 m/s²`],
+[`غلط: يعني القوة الصافية 71.5 N، فالاحتكاك 8.5 N بس الاحتكاك الفعلي 15 N.`,
+`صح: (80 − 15)/13 = 5.0 m/s².`,
+`غلط: يعني الاحتكاك 21.5 N، بس الفعلي 15 N.`,
+`غلط: يعني الاحتكاك 28 N، بس الفعلي 15 N.`,
+`غلط: يعني الاحتكاك 34.5 N، بس الفعلي 15 N.`],
+{img:'fig/d12.png'}),
+
+Q(`If a non-zero net force acting on a moving body is constant in magnitude at all times and perpendicular to the velocity, then:`,
+['the object moves in a straight line at a changing speed.','the object moves in a circle at a changing speed.','the object moves in a straight line at a constant speed.','the object moves in a circle at a constant speed.','the object is at rest.'],3,
+[`القوة ⟂ السرعة، فما تشتغل شغل (ما تغير مقدار السرعة) بس تغير <b>اتجاهها</b> باستمرار.`,`قوة ثابتة المقدار ودايماً عمودية على الحركة = قوة مركزية ← حركة دائرية بسرعة ثابتة.`],
+[`غلط: الخط المستقيم يحتاج القوة نفس خط الحركة، مو عمودية.`,
+`غلط: لتغير السرعة نحتاج مركبة قوة مماسية، وما في.`,
+`غلط: السرعة الثابتة بخط مستقيم تعني قوة صافية صفر، والمعطى إنها مو صفر.`,
+`صح: circle at constant speed.`,
+`غلط: الجسم يتحرك (المعطى moving body).`]),
+
+Q(`A child rides a bicycle at constant speed around a track with two straight and two semicircular sections. Which points have zero acceleration?`,
+['B and C','A and B','B and E','only B','only D'],2,
+[`السرعة ثابتة بالمقدار. التسارع يكون صفر فقط لما الاتجاه ما يتغير، يعني على الأجزاء <b>المستقيمة</b>.`,`على نصفي الدائرة: يوجد تسارع مركزي [[a = v²/r ≠ 0]].`,`النقطتان B (المستقيم العلوي) و E (المستقيم السفلي) على الخطوط المستقيمة ← a = 0.`,`A و C و D على المقاطع المنحنية.`],
+[`غلط: C على المقطع المنحني (يسار)، فيه تسارع مركزي.`,
+`غلط: A على المقطع المنحني (يمين).`,
+`صح: B و E على المستقيمين.`,
+`غلط: E بعد على مقطع مستقيم، فتسارعها صفر، يعني B مو لحالها.`,
+`غلط: D على المقطع المنحني، فيها تسارع مركزي.`],
+{img:'fig/d14.png'}),
+
+Q(`A 3 kg box, initially at rest, is pushed 5 m along a rough horizontal floor with a constant force F = 129 N. The coefficient of kinetic friction is 0.300. The final speed (in m/s) of the box is:`,
+['22','20','15','12','10'],1,
+[`الاحتكاك: [[f = μ m g = 0.3 × 3 × 10 = 9 N]]`,`القوة الصافية = 129 − 9 = 120 N، فالتسارع [[a = 120/3 = 40 m/s²]].`,`$v² = 2 a d = 2 (40)(5) = 400  ←  v = 20 m/s`,`أو بالشغل: [[(129 − 9)(5) = ½(3)v²]] ← [[600 = 1.5 v²]] ← [[v = 20]].`],
+[`غلط: v = 22 يحتاج قوة صافية 145 N، وقوة الدفع كلها 129 N فقط.`,
+`صح: 20 m/s.`,
+`غلط: v = 15 يعني الاحتكاك 61.5 N، بس الفعلي 9 N.`,
+`غلط: v = 12 يعني احتكاك 85.8 N.`,
+`غلط: v = 10 يعني احتكاك 99 N.`]),
+
+Q(`A force F = (25i + 18j) N, acts on an object moving it from its initial position r1 = (12i + 36j) m to the position r2 = (32i − 4j) m. The work (in J) done by F is:`,
+['100','20','−60','−140','−220'],4,
+[`الإزاحة: [[Δr = r2 − r1 = (32−12) i + (−4−36) j = 20 i − 40 j]]`,`$W = F · Δr = (25)(20) + (18)(−40) = 500 − 720 = −220 J`],
+[`غلط: ما يطلع من F·Δr.`,`غلط: ما يطلع من F·Δr.`,`غلط: ما يطلع من F·Δr.`,`غلط: ما يطلع من F·Δr.`,
+`صح: 500 − 720 = −220 J (شغل سالب لأن مركبة y للقوة عكس الإزاحة).`]),
+
+Q(`A force F = 5.2 x³ (N) acts on an object in the x-direction. How much work (in J) is done by this force in moving the object from xi = 0 to xf = 2 m?`,
+['20.8','105.3','332.8','812.5','1684.8'],0,
+[`القوة تتغير مع x، فالشغل = تكامل:`,`$W = ∫ F dx = ∫ 5.2 x³ dx = 5.2 x⁴ / 4 = 1.3 x⁴`,`$W = 1.3 (2)⁴ − 0 = 1.3 × 16 = 20.8 J`],
+[`صح: 1.3 × 16 = 20.8 J.`,
+`غلط: ما يطلع من التكامل. (لو استخدمت F × x بقيمة F عند x = 2 تطلع 83.2 J، وهذا غلط أيضاً لأن F متغيرة.)`,
+`غلط: ما يطلع من التكامل.`,`غلط: ما يطلع من التكامل.`,`غلط: ما يطلع من التكامل.`]),
+
+Q(`A 0.250 kg ball compresses a vertical spring by 0.200 m. After release, it travels upward. If the spring’s force constant is 450 N/m, then how high (in m) above the release point does the ball rise?`,
+['4.0','3.6','3.2','2.8','2.4'],1,
+[`طاقة النابض كلها تصير طاقة وضع للكرة (h من نقطة الإطلاق):`,`$½ k x² = m g h`,`$½ (450)(0.2)² = 9 J = (0.25)(10) h`,`$h = 9 / 2.5 = 3.6 m`],
+[`غلط: h = 4.0 تحتاج 10 J، والنابض فيه 9 J فقط.`,
+`صح: 9/2.5 = 3.6 m.`,
+`غلط: h = 3.2 تعطي mgh = 8 J (أقل من 9 J).`,
+`غلط: h = 2.8 تعطي 7 J.`,
+`غلط: h = 2.4 تعطي 6 J.`],
+{img:'fig/d18.png'}),
+
+Q(`A block of mass m = 2 kg is attached to a spring of force constant k = 500 N/m. The block is pulled to position x = 8 cm and released from rest. Find the speed (in m/s) of the block as it passes the equilibrium position if the coefficient of kinetic friction is 0.35.`,
+['0.52','0.69','0.86','1.02','1.18'],3,
+[`الطاقة الابتدائية بالنابض مطروح منها شغل الاحتكاك = الطاقة الحركية:`,`$½ k x² − μ m g x = ½ m v²`,`$½(500)(0.08)² = 1.6 J ,   μ m g x = 0.35(2)(10)(0.08) = 0.56 J`,`$½(2) v² = 1.6 − 0.56 = 1.04  ←  v = √1.04 = 1.02 m/s`],
+[`غلط: v = 0.52 يعني KE = 0.27 J فقط، بس الباقي 1.04 J.`,
+`غلط: v = 0.69 تطلع لو حسبت مسافة الاحتكاك 16 cm (ضعف) بدل 8 cm.`,
+`غلط: ما يطلع من المعادلة الصحيحة.`,
+`صح: v = 1.02 m/s.`,
+`غلط: ما يطلع. (بدون احتكاك تطلع 1.26، والاحتكاك لازم ينقص السرعة أكثر من هالقيمة.)`],
+{img:'fig/d19.png',warn:`نص السؤال يقول x = 8 cm بس الرسمة مكتوب عليها 5 cm. الحل على 8 cm (النص)، وبـ 5 cm تطلع 0.52.`}),
+
+Q(`A worker pushes a wagon with a horizontal force of 250 N. If the wagon moves horizontally a total of 120 m in 8 min, then the average power (in Watt) generated by the worker is:`,
+['37.5','50.0','62.5','75.0','87.5'],2,
+[`نحول الدقايق لثواني: [[t = 8 min = 480 s]].`,`$W = F d = 250 × 120 = 30 000 J`,`$P = W / t = 30 000 / 480 = 62.5 W`],
+[`غلط: ما يطلع من W/t.`,`غلط: ما يطلع من W/t.`,
+`صح: 62.5 W.`,
+`غلط: ما يطلع من W/t.`,
+`غلط: ما يطلع من W/t. (ملاحظة: هذا الخيار مكتوب (a) بالورقة مع إنه الخامس.)`],
+{warn:`في ورقة الامتحان الخيار الأخير مكتوب (a) بدل (e).`}),
+
+Q(`The magnitude of the net force exerted in the x-direction on a 2.5 kg particle varies in time as shown in figure. The impulse magnitude (in N·s) of the force over the 6 ms time interval is:`,
+['1.4','1.6','1.8','2.0','zero'],2,
+[`الـ <b>impulse</b> = المساحة تحت منحنى F–t. (الكتلة 2.5 kg ما تدخل بالحل.)`,`$0→1 ms: ½(1)(400) = 200 N·ms`,`$1→4 ms: (3)(400) = 1200 N·ms`,`$4→6 ms: ½(2)(400) = 400 N·ms`,`$J = 200 + 1200 + 400 = 1800 N·ms = 1.8 N·s`],
+[`غلط: 1.4 يطلع لو نسيت المثلث الأخير (1200 + 200).`,
+`غلط: 1.6 يطلع لو نسيت المثلث الأول (1200 + 400).`,
+`صح: 1.8 N·s.`,
+`غلط: 2.0 يطلع من 400 × 5 ms، مو شكل الرسمة.`,
+`غلط: القوة موجبة طول الوقت، فالمساحة مو صفر.`],
+{img:'fig/d21.png'}),
+
+Q(`You drop an egg from rest with no air resistance. As it falls,`,
+['its mechanical energy is conserved, but its momentum is not conserved.','only its kinetic energy is conserved.','both its momentum and its mechanical energy are conserved.','only its momentum is conserved.','only its gravitational potential energy is conserved.'],0,
+[`بدون مقاومة هواء القوة الوحيدة هي الجاذبية (قوة محافظة) ← الطاقة الميكانيكية [[KE + PE]] ثابتة.`,`لكن الجاذبية قوة خارجية على البيضة، فالزخم [[p = mv]] يزيد مع السقوط ← مو محفوظ.`],
+[`صح: الطاقة الميكانيكية محفوظة، الزخم لا.`,
+`غلط: KE تزيد (السرعة تزيد)، مو ثابتة.`,
+`غلط: الزخم يتغير لأن v تزيد.`,
+`غلط: الزخم مو محفوظ (v تتغير).`,
+`غلط: PE تنقص مع النزول، مو ثابتة.`]),
+
+Q(`A mass of M = 3 kg initially moving with a velocity of V = 3.5 m/s in the positive x-direction explodes into two pieces, m1 = 1 kg and m2 = 2 kg. If m1 is seen moving at an angle θ1 = 37° and m2 at θ2 = 45° as shown, then the value of v1 (in m/s) is:`,
+['6.0','7.5','9.0','10.5','12.0'],1,
+[`الزخم محفوظ بالمحورين. الابتدائي: [[p_x = 3 × 3.5 = 10.5]] و [[p_y = 0]].`,`$y: 0 = v1 sin 37° − 2 v2 sin 45°  ←  v2 = 0.6 v1 / (2 × 0.707) = 0.424 v1`,`$x: 10.5 = v1 cos 37° + 2 v2 cos 45° = 0.8 v1 + 2(0.707)(0.424 v1) = 0.8 v1 + 0.6 v1`,`$10.5 = 1.4 v1  ←  v1 = 7.5 m/s`],
+[`غلط: v1 = 6 يعطي p_x = 1.4 × 6 = 8.4 بدل 10.5.`,
+`صح: 1.4 v1 = 10.5 ← v1 = 7.5 m/s.`,
+`غلط: v1 = 9 يعطي p_x = 12.6 بدل 10.5.`,
+`غلط: 10.5 هو الزخم الكلي (M V)، مو v1. تطلع لو افترضت إن m1 لحالها تاخذ كل الزخم.`,
+`غلط: v1 = 12 يعطي p_x = 16.8.`],
+{img:'fig/d23.png'}),
+
+Q(`A bullet of mass m = 10 gram and speed v passes completely through a pendulum bob of mass M = 240 gram. The bullet emerges with a speed of v/2. The pendulum bob is suspended by a string of length ℓ = 2.5 m, and negligible mass. The minimum value of v (in m/s) such that the pendulum mass M will barely swing through a complete vertical circle is:`,
+['447.2','469.6','491.9','514.3','536.7'],4,
+[`<b>الجزء 1: الاصطدام (الزخم):</b>`,`$m v = m (v/2) + M V  ←  V = m v / (2M) = 10 v / 480 = v / 48`,`<b>الجزء 2: الدائرة الكاملة بالكاد:</b> عند القمة التوتر = 0 ، [[m g = M v_top²/ℓ]] ← [[v_top² = g ℓ]].`,`الطاقة من القاع للقمة: [[½V² = ½ v_top² + g (2ℓ)]] ← [[V² = 5 g ℓ]]`,`$V = √(5 × 10 × 2.5) = √125 = 11.18 m/s`,`$v = 48 V = 48 × 11.18 = 536.7 m/s`],
+[`غلط: يطلع لو استخدمت V = v/40 بدل v/48.`,
+`غلط: يطلع لو استخدمت V = v/42.`,
+`غلط: يطلع لو استخدمت V = v/44.`,
+`غلط: يطلع لو استخدمت V = v/46.`,
+`صح: v = 48 × 11.18 = 536.7 m/s.`],
+{img:'fig/d24.png'}),
+];
+
+/* Dec 2024 - Form 2 */
+const F2=[
+Q(`The position-time diagram of an object moving along x-axis is shown. The speed (in m/s) of the object at t = 5 s is:`,['zero','−4','2','−3','1'],4,
+[`السرعة = ميل الخط: [[(0 − 6)/6 = −1 m/s]] والـ speed هو المقدار = 1.`],
+[`غلط: الخط مائل، الجسم يتحرك.`,`غلط: speed ما تكون سالبة.`,`غلط: 2 مو الميل.`,`غلط: speed ما تكون سالبة.`,`صح: |−1| = 1 m/s.`],{img:'fig/d1.png'}),
+Q(`A dog running at a constant velocity of 10 m/s is 20 m behind a cat moving at a constant velocity of 5 m/s. The time (in s) it takes the dog to catch the cat is:`,['7','6','5','4','3'],3,
+[`$t = 20 / (10 − 5) = 4 s`],
+[`غلط: عند t=7 الكلب سبقها.`,`غلط: عند t=6 الكلب 60 والقطة 50.`,`غلط: عند t=5 الكلب 50 والقطة 45.`,`صح: الاثنين عند 40 m.`,`غلط: عند t=3 الكلب 30 والقطة 35.`]),
+Q(`Which among the following statements is wrong for one dimensional motion?`,['The average velocity of an object will equal the instantaneous velocity when the acceleration is zero.','The position-time diagram will always be a straight line when instantaneous velocity is constant.','When an object is thrown upward and reaches its maximum height, velocity and acceleration are both zero.','The distance travelled downward by a free-falling body will increase each second.','The velocity-time diagram for an object’s motion is a straight line when acceleration is constant.'],2,
+[`عند أعلى نقطة v = 0 بس التسارع g = 10 لتحت، فالعبارة (c) هي الغلط.`],
+[`مو الجواب: صحيحة.`,`مو الجواب: صحيحة.`,`الجواب: التسارع مو صفر عند القمة.`,`مو الجواب: صحيحة.`,`مو الجواب: صحيحة.`]),
+Q(`A particle starts from the origin with an initial velocity vi = (4i − 3j) m/s, and moves in the xy-plane with constant acceleration of a = (i − 2j) m/s². The speed (in m/s) of the particle at time t = 3 s is:`,['9.2','11.4','13.6','15.8','18.0'],1,
+[`$vx = 4 + 3 = 7 ,  vy = −3 − 6 = −9`,`$speed = √(49 + 81) = 11.4 m/s`],
+[`غلط: ما يطلع من (7, −9).`,`صح: 11.4 m/s.`,`غلط: ما يطلع.`,`غلط: ما يطلع.`,`غلط: 18.0 هي السرعة عند t = 6 s (Form 1).`]),
+Q(`A ball is thrown with an initial velocity of v0 = 10 m/s at an angle θ = 53°, from the top of a building of height h = 20 m. The vertical displacement (in m) of the ball when it hits the ground is:`,['−20','3.2','23.2','20','−23.2'],0,
+[`$Δy = y_f − y_i = 0 − 20 = −20 m`],
+[`صح: −20 m.`,`غلط: 3.2 هو الارتفاع فوق السطح.`,`غلط: 23.2 أقصى ارتفاع عن الأرض.`,`غلط: الإشارة لازم سالبة.`,`غلط: خلطت أقصى ارتفاع مع الإزاحة.`]),
+Q(`A ball is thrown from a building with an initial velocity of 8 m/s at an angle of 37° below the horizontal as shown in the figure. If it strikes the ground 3 s later, then the height (in m) of the building is:`,['29.6','59.4','99.2','149','208.8'],1,
+[`$v0y = 8 sin 37° = 4.8 m/s (لتحت)`,`$h = 4.8(3) + 5(3²) = 14.4 + 45 = 59.4 m`],
+[`غلط: أقل من جزء السقوط الحر (45) + 14.4.`,`صح: 59.4 m.`,`غلط: ما يطلع.`,`غلط: 149 هي لو t = 5 s (Form 1).`,`غلط: ما يطلع.`],{img:'fig/d6.png'}),
+Q(`A pendulum with a cord of length ℓ = 1 m swings in a vertical plane. When the pendulum is in the horizontal positions at θ = 90° its speed is 5.8 m/s. The magnitude of the total acceleration (in m/s²) for this position is:`,['26.9','28.8','30.8','32.9','35.1'],4,
+[`$a_r = v²/ℓ = 33.64 ,  a_t = g = 10`,`$a = √(33.64² + 10²) = 35.1 m/s²`],
+[`غلط: 26.9 لو v = 5 (Form 1).`,`غلط: ما يطلع.`,`غلط: ما يطلع.`,`غلط: ما يطلع.`,`صح: 35.1 m/s².`],{img:'fig/d7.png'}),
+Q(`An 8 kg object undergoes an acceleration given by a = (0.3i + 0.4j) m/s². The magnitude of the resultant force (in N) acting on the object is:`,['1','2','3','4','5'],3,
+[`$|a| = 0.5 ,  F = 8 × 0.5 = 4 N`],
+[`غلط: ما يطلع من m|a|.`,`غلط: ما يطلع.`,`غلط: 3 لو m = 6 (Form 1).`,`صح: 4 N.`,`غلط: ما يطلع.`]),
+Q(`A rubber ball is dropped onto the floor. What force causes the ball to bounce?`,['gravity','air resistance','reaction force of the floor','gravity, friction and air resistance','friction'],2,
+[`الأرض ترد على ضغط الكرة بقوة لفوق (نيوتن الثالث).`],
+[`غلط: الجاذبية لتحت.`,`غلط: مقاومة الهواء تعاكس الحركة وما تسبب النطة.`,`صح: رد فعل الأرض.`,`غلط: ولا وحدة تدفع لفوق.`,`غلط: الاحتكاك مماسي.`]),
+Q(`A man with a mass of 80 kg is standing on a weight scale in an elevator. If the elevator is moving downward with an acceleration of 2 m/s², then the reading on the scale (in N) is:`,['560','640','720','800','880'],1,
+[`$N = m (g − a) = 80 (8) = 640 N`],
+[`غلط: 560 لو m = 70 (Form 1).`,`صح: 640 N.`,`غلط: ما يطلع.`,`غلط: 800 هو الوزن بدون تسارع.`,`غلط: أكبر من الوزن، والتسارع لتحت.`]),
+Q(`A 12 gram bullet hits a fixed target at a speed of 280 m/s and penetrates 21 cm into it. What is the magnitude (in N) of the stopping force acting on the bullet? Assume the stopping force is constant.`,['2240','2800','3360','3920','4480'],0,
+[`$F d = ½ m v²`,`$F = ½(0.012)(280²)/0.21 = 2240 N`],
+[`صح: 2240 N.`,`غلط: ما يطلع.`,`غلط: 3360 لو m = 18 g (Form 1).`,`غلط: ما يطلع.`,`غلط: ما يطلع.`]),
+Q(`An 8 kg object hangs from a cord over a frictionless pulley, connected to a 5 kg block on a table. If the coefficient of kinetic friction is 0.560, then the system’s acceleration (in m/s²) is:`,['5.5','5.0','4.5','4.0','3.5'],3,
+[`$a = (80 − 0.56×50)/13 = 52/13 = 4.0 m/s²`],
+[`غلط: ما يطلع.`,`غلط: 5.0 لو μ = 0.3 (Form 1).`,`غلط: ما يطلع.`,`صح: 4.0 m/s².`,`غلط: ما يطلع.`],{img:'fig/d12.png'}),
+Q(`If a non-zero net force acting on a moving body is constant in magnitude at all times and perpendicular to the velocity, then:`,['the object moves in a straight line at a changing speed.','the object moves in a circle at a changing speed.','the object is at rest.','the object moves in a straight line at a constant speed.','the object moves in a circle at a constant speed.'],4,
+[`قوة عمودية على السرعة تغير الاتجاه بس ← دائرة بسرعة ثابتة.`],
+[`غلط: القوة مو على خط الحركة.`,`غلط: ما في مركبة مماسية تغير السرعة.`,`غلط: الجسم يتحرك.`,`غلط: هذا لو القوة الصافية صفر.`,`صح.`]),
+Q(`A child rides a bicycle at constant speed around a track with two straight and two semicircular sections. Which points have zero acceleration?`,['B and C','A and B','only B','B and E','only D'],3,
+[`التسارع صفر على المستقيم بس: B و E.`],
+[`غلط: C على المنحنى.`,`غلط: A على المنحنى.`,`غلط: E مستقيم بعد.`,`صح: B و E.`,`غلط: D منحنى.`],{img:'fig/d14.png'}),
+Q(`A 2.5 kg box, initially at rest, is pushed 5 m along a rough horizontal floor with a constant force F = 129 N. The coefficient of kinetic friction is 0.320. The final speed (in m/s) of the box is:`,['22','20','15','12','10'],0,
+[`$f = 0.32×2.5×10 = 8 N`,`$(129 − 8)(5) = ½(2.5) v²`,`$v² = 484  →  v = 22 m/s`],
+[`صح: 22 m/s.`,`غلط: 20 لو m = 3 (Form 1).`,`غلط: ما يطلع.`,`غلط: ما يطلع.`,`غلط: ما يطلع.`],{warn:`لاحظ: شغل الاحتكاك سالب. لو جمعته موجب ما تطلع 22.`}),
+Q(`A force F = (25i + 12j) N, acts on an object moving it from its initial position r1 = (12i + 36j) m to the position r2 = (32i − 4j) m. The work (in J) done by F is:`,['100','20','−60','−140','−220'],1,
+[`$Δr = 20i − 40j`,`$W = 25(20) + 12(−40) = 500 − 480 = 20 J`],
+[`غلط: ما يطلع.`,`صح: 20 J.`,`غلط: ما يطلع.`,`غلط: ما يطلع.`,`غلط: −220 لو Fy = 18 (Form 1).`]),
+Q(`A force F = 5.2 x³ (N) acts on an object in the x-direction. How much work (in J) is done by this force in moving the object from x = 0 to x = 4 m?`,['20.8','105.3','332.8','812.5','1684.8'],2,
+[`$W = 1.3 x⁴ = 1.3 × 256 = 332.8 J`],
+[`غلط: 20.8 لو x = 2 (Form 1).`,`غلط: 105.3 هي لو x = 3.`,`صح: 332.8 J.`,`غلط: 812.5 لو x = 5.`,`غلط: 1684.8 لو x = 6.`]),
+Q(`A 0.250 kg ball compresses a vertical spring by 0.200 m. After release, it travels upward. If the spring’s force constant is 300 N/m, then how high (in m) above the release point does the ball rise?`,['4.0','3.6','3.2','2.8','2.4'],4,
+[`$½(300)(0.04) = 6 J = 2.5 h  →  h = 2.4 m`],
+[`غلط: يحتاج 10 J.`,`غلط: 3.6 لو k = 450 (Form 1).`,`غلط: يحتاج 8 J.`,`غلط: يحتاج 7 J.`,`صح: 2.4 m.`],{img:'fig/d18.png'}),
+Q(`A block of mass m = 2 kg is attached to a spring of force constant k = 500 N/m. The block is pulled to position x = 5 cm and released from rest. Find the speed (in m/s) of the block as it passes the equilibrium position if the coefficient of kinetic friction is 0.35.`,['0.52','0.69','0.86','1.02','1.18'],0,
+[`$½(500)(0.05²) − 0.35(20)(0.05) = ½(2)v²`,`$0.625 − 0.35 = 0.275 = v²  →  v = 0.52 m/s`],
+[`صح: 0.52 m/s.`,`غلط: ما يطلع.`,`غلط: ما يطلع.`,`غلط: 1.02 لو x = 8 cm (Form 1).`,`غلط: ما يطلع.`],{img:'fig/d19.png'}),
+Q(`A worker pushes a wagon with a horizontal force of 200 N. If the wagon moves horizontally a total of 120 m in 8 min, then the average power (in Watt) generated by the worker is:`,['37.5','50.0','62.5','75.0','87.5'],1,
+[`$P = 200×120 / 480 = 50 W`],
+[`غلط: يعني F = 150 N.`,`صح: 50 W.`,`غلط: 62.5 لو F = 250 (Form 1).`,`غلط: يعني F = 300 N.`,`غلط: يعني F = 350 N.`],{warn:`الخيار الأخير مكتوب (a) بالورقة بدل (e).`}),
+Q(`The magnitude of the net force exerted in the x-direction on a 2.5 kg particle varies in time as shown in figure. The impulse magnitude (in N·s) of the force over the 6 ms time interval is:`,['1.4','1.6','1.8','2.0','zero'],1,
+[`المساحة تحت F–t. لاحظ: بهالنموذج القوة توصل 400 عند <b>2 ms</b>.`,`$0→2: ½(2)(400) = 400`,`$2→4: 2(400) = 800`,`$4→6: ½(2)(400) = 400`,`$المجموع 1600 N·ms = 1.6 N·s`],
+[`غلط: ما يطلع من المساحة.`,`صح: 1.6 N·s.`,`غلط: 1.8 جواب Form 1 (هناك القوة توصل 400 عند 1 ms).`,`غلط: ما يطلع.`,`غلط: المساحة موجبة.`],{svg:'F2Q21'}),
+Q(`You drop an egg from rest with no air resistance. As it falls,`,['only its momentum is conserved.','only its kinetic energy is conserved.','its mechanical energy is conserved, but its momentum is not conserved.','both its momentum and its mechanical energy are conserved.','only its gravitational potential energy is conserved.'],2,
+[`الجاذبية محافظة ← الطاقة الميكانيكية ثابتة. بس هي قوة خارجية على البيضة ← الزخم يزيد مع السقوط.`],
+[`غلط: الزخم يزيد.`,`غلط: KE تزيد.`,`صح.`,`غلط: الزخم مو محفوظ لأن السرعة تزيد. (بعض النسخ المحلولة محددة هالخيار، وهو غلط.)`,`غلط: PE تنقص.`]),
+Q(`A mass of M = 3 kg initially moving with a velocity of V = 2.8 m/s in the positive x-direction explodes into two pieces, m1 = 1 kg and m2 = 2 kg. If m1 is seen moving at an angle θ1 = 37° and m2 at θ2 = 45° as shown, then the value of v1 (in m/s) is:`,['6.0','7.5','9.0','10.5','12.0'],0,
+[`$y: 0.6 v1 = √2 v2`,`$x: 8.4 = 0.8 v1 + √2 v2 = 1.4 v1`,`$v1 = 6.0 m/s`],
+[`صح: 6.0 m/s.`,`غلط: 7.5 لو V = 3.5 (Form 1).`,`غلط: ما يحفظ الزخم.`,`غلط: ما يحفظ الزخم.`,`غلط: ما يحفظ الزخم.`],{img:'fig/d23.png'}),
+Q(`A bullet of mass m = 10 gram and speed v passes completely through a pendulum bob of mass M = 230 gram. The bullet emerges with a speed of v/2. The pendulum bob is suspended by a string of length ℓ = 2.5 m, and negligible mass. The minimum value of v (in m/s) such that the pendulum mass M will barely swing through a complete vertical circle is:`,['447.2','469.6','491.9','514.3','536.7'],3,
+[`$V = m v / (2M) = v/46`,`$V = √(5 g ℓ) = 11.18 m/s`,`$v = 46 × 11.18 = 514.3 m/s`],
+[`غلط: يعني V = v/40.`,`غلط: يعني V = v/42.`,`غلط: يعني V = v/44.`,`صح: 514.3 m/s.`,`غلط: 536.7 لو M = 240 (Form 1).`],{img:'fig/d24.png'}),
+];
+
+const F25=[
+Q(`An object that is moving at 30 m/s slows down at a constant acceleration of (−5 m/s²). The time needed for the object to stop (in s) is:`,
+['6','7','8','9','10'],0,
+[`الجسم يوقف يعني السرعة النهائية صفر.`,`$v = v0 + a t`,`$0 = 30 + (−5) t`,`$t = 30 / 5 = 6 s`],
+[`صح: السرعة تنزل 5 m/s كل ثانية، فمن 30 لين صفر تحتاج 30/5 = 6 ثواني.`,
+`غلط: لو t = 7 s تصير السرعة 30 − 5×7 = −5 m/s، يعني الجسم وقف وبعدين رجع يمشي بالاتجاه المعاكس.`,
+`غلط: عند t = 8 s تطلع v = 30 − 40 = −10 m/s، مو صفر.`,
+`غلط: عند t = 9 s تطلع v = −15 m/s، مو صفر.`,
+`غلط: عند t = 10 s تطلع v = −20 m/s، مو صفر.`]),
+
+Q(`The position of an object is given by x = 2t³ + 5t (in m). Its average acceleration (in m/s²) between t = 0 and t = 4 s is:`,
+['12','15','18','21','24'],4,
+[`المطلوب <b>average acceleration</b> يعني التغير في السرعة ÷ الزمن، مو التسارع اللحظي.`,`$v = dx/dt = 6t² + 5`,`$v(0) = 5 m/s ,  v(4) = 6(16) + 5 = 101 m/s`,`$a_avg = (101 − 5) / (4 − 0) = 24 m/s²`,`تأكيد: التسارع اللحظي a = 12t يزيد خطي، فمتوسطه = (0 + 48)/2 = 24 ✓`],
+[`غلط: رقم 12 ما يطلع من Δv/Δt. هذا تقريباً قيمة a = 12t عند t = 1 s، يعني تسارع لحظي بوقت غلط.`,
+`غلط: ما يطلع من أي طريقة صحيحة. المتوسط لازم يكون Δv/Δt = 96/4.`,
+`غلط: ما يطلع من أي طريقة صحيحة، والفرق بين السرعتين 96 مو 72.`,
+`غلط: ما يطلع من Δv/Δt. لازم Δv = 96 م/ث بالضبط.`,
+`صح: (101 − 5)/4 = 24 m/s².`]),
+
+Q(`A stone dropped from rest from the top of a building with a height of 80 m. The magnitude of the velocity of the stone when it hits the ground (in m/s) is:`,
+['30','40','50','60','75'],1,
+[`ساقط من السكون (v0 = 0) ومسافة السقوط 80 m.`,`$v² = v0² + 2 g h = 0 + 2(10)(80) = 1600`,`$v = √1600 = 40 m/s`],
+[`غلط: السرعة 30 m/s تحتاج ارتفاع بس v²/2g = 900/20 = 45 m.`,
+`صح: √(2gh) = 40 m/s.`,
+`غلط: السرعة 50 m/s تحتاج ارتفاع 2500/20 = 125 m، والبناية 80 m بس.`,
+`غلط: السرعة 60 m/s تحتاج ارتفاع 180 m.`,
+`غلط: السرعة 75 m/s تحتاج ارتفاع حوالي 281 m.`]),
+
+Q(`Two stones of mass 2 kg and 8 kg are thrown vertically upward from the ground with the same initial speed of 50 m/s. The ratio of the acceleration (a1/a2) of the first stone to the acceleration of the second stone at their respective maximum heights is:`,
+['1','2','3','4','5'],0,
+[`الجسم بعد ما ينرمى، القوة الوحيدة عليه هي الجاذبية، فتسارعه = g دايماً (فوق، تحت، وعند أعلى نقطة).`,`$a1 = a2 = g = 10 m/s²`,`$a1 / a2 = 1`,`الكتلة ما تأثر على تسارع السقوط الحر، لأن m تروح من الطرفين في [[mg = ma]].`],
+[`صح: التسارع g لكل الجسمين بغض النظر عن الكتلة، فالنسبة 1.`,
+`غلط: النسبة 2 تعني إن تسارع واحد ضعف الثاني، بس الاثنين تسارعهم g.`,
+`غلط: نفس السبب، ما في شي يخلي النسبة 3.`,
+`غلط: 4 هي نسبة الكتل (8/2)، بس تسارع السقوط الحر ما يعتمد على الكتلة.`,
+`غلط: ما في أي سبب فيزيائي لهالنسبة.`]),
+
+Q(`Two vectors are given as follows: A = 3i − 2j − 3k and B = −4i − 2j − 3k. The magnitude of |A − B| is closest to:`,
+['7.00','8.06','9.22','10.63','12.21'],0,
+[`نطرح مركبة مركبة:`,`$A − B = (3 − (−4)) i + (−2 − (−2)) j + (−3 − (−3)) k`,`$A − B = 7 i + 0 j + 0 k`,`$|A − B| = √(7² + 0 + 0) = 7.00`],
+[`صح: مركبتي j و k تروحون صفر لأنهم متساوين بالاثنين، فيبقى 7.`,
+`غلط: √(7²+4²) = √65 = 8.06. هذا يطلع لو غلطت بإشارة مركبة j (حسبتها −2 − 2 = −4 بدل 0).`,
+`غلط: √(7²+6²) = √85 = 9.22. هذا يطلع لو غلطت بإشارة مركبة k (−3 − 3 = −6 بدل 0).`,
+`غلط: ما يطلع إلا لو أخطأت بإشارات كذا مركبة مع بعض.`,
+`غلط: ما يطلع من أي طريقة صحيحة.`]),
+
+Q(`A varying force (Fx) acting on an object as a function of its position is given in the figure. Find the total work (in J) done by the force from x = 5.0 m to x = 15 m.`,
+['22.5','19.5','16.5','13.5','10.5'],0,
+[`الشغل = المساحة تحت منحنى F مقابل x.`,`$من 5 إلى 10: مستطيل  3 × 5 = 15 J`,`$من 10 إلى 15: مثلث  ½ × 5 × 3 = 7.5 J`,`$W = 15 + 7.5 = 22.5 J`],
+[`صح: مستطيل 15 + مثلث 7.5 = 22.5 J.`,
+`غلط: ما يطلع من أي جمع مساحات صحيح بالرسمة.`,
+`غلط: ما يطلع من أي جمع مساحات صحيح.`,
+`غلط: لو حسبت جزء بس (المستطيل 15 أو المثلث 7.5) ما تطلع هالقيمة.`,
+`غلط: ما يطلع من الرسمة.`],
+{img:'fig/m6.png'}),
+
+Q(`A projectile is fired with an initial speed v0 = 10 m/s at an angle θ = 60°. What is the speed (in m/s) of the projectile at its maximum height?`,
+['2','3','4','5','6'],3,
+[`عند أعلى نقطة السرعة العمودية vy = 0، وتبقى بس السرعة الأفقية (ثابتة).`,`$v = v0 cos θ = 10 cos 60° = 5 m/s`],
+[`غلط: ما يطلع من أي مركبة.`,`غلط: ما يطلع من أي مركبة.`,`غلط: ما يطلع من أي مركبة.`,
+`صح: vx = 10 cos 60° = 5 m/s.`,
+`غلط: ما يطلع من أي مركبة. (ملاحظة: v0 sin 60° = 8.66 هي السرعة العمودية الابتدائية، وهي صفر عند القمة.)`]),
+
+Q(`Two identical balls are attached to two ropes and rotating in a horizontal circle with the same speed as shown. Which ball has the larger amount of acceleration?`,
+['Ball 1','Ball 1 and Ball 2 have the same acceleration','Not enough information','Ball 2'],3,
+[`حركة دائرية، التسارع المركزي:`,`$a = v² / r`,`السرعة v نفسها للكرتين، فالتسارع يزيد لما يصغر نصف القطر.`,`Ball 2 على الدائرة الصغيرة (r أصغر) ← تسارعها أكبر.`],
+[`غلط: Ball 1 على الدائرة الكبيرة (r أكبر)، فتسارعها v²/r أصغر.`,
+`غلط: بيكونون نفس التسارع بس لو r نفسه، وهنا r مختلف.`,
+`غلط: المعلومات كافية: v نفسها والـ r واضح من الرسمة.`,
+`صح: r أصغر ← v²/r أكبر.`],
+{img:'fig/m8.png'}),
+
+Q(`Two blocks of masses m1 = 7 kg and m2 = 5 kg are placed in contact with each other on a frictionless horizontal surface. A constant horizontal force F = 30 N is applied to m1, as shown in the figure. Determine the magnitude of the contact force (in N) between the two blocks.`,
+['6.25','8.33','10.42','11.66','12.50'],4,
+[`أول شي نطلع تسارع النظام كله (الكتلتين يتحركون مع بعض):`,`$a = F / (m1 + m2) = 30 / 12 = 2.5 m/s²`,`قوة التلامس هي الوحيدة اللي تحرك m2:`,`$N = m2 a = 5 × 2.5 = 12.5 N`,`تأكيد من جهة m1: [[F − N = m1 a]] ← [[30 − 12.5 = 17.5 = 7 × 2.5]] ✓`],
+[`غلط: ما يطلع من m2·a ولا من F − m1·a.`,`غلط: ما يطلع من أي طريقة صحيحة.`,`غلط: ما يطلع من أي طريقة صحيحة.`,`غلط: ما يطلع من أي طريقة صحيحة.`,
+`صح: N = m2·a = 12.5 N.`],
+{img:'fig/m9.png'}),
+
+Q(`A container with a mass of 350 g hangs at rest from two strings. The string under tension T2 is directed at an angle θ = 37° from the horizontal direction as seen below. Determine the tensions (in N) in the two strings?`,
+['4.2 and 3.3','5.8 and 4.7','7.5 and 6','9.2 and 7.3','T1 = T2'],1,
+[`الكتلة 350 g = 0.35 kg، فالوزن W = 0.35 × 10 = 3.5 N.`,`الجسم ساكن (equilibrium):`,`$عمودي: T2 sin 37° = 3.5  ←  T2 = 3.5 / 0.6 = 5.83 N`,`$أفقي: T1 = T2 cos 37° = 5.83 × 0.8 = 4.67 N`],
+[`غلط: هالقيم تنفع لو الوزن 2.5 N (كتلة 250 g)، بس الكتلة 350 g.`,
+`صح: T2 = 5.8 N و T1 = 4.7 N.`,
+`غلط: هالقيم تنفع لو الوزن 4.5 N (كتلة 450 g).`,
+`غلط: هالقيم تنفع لو الوزن 5.5 N (كتلة 550 g).`,
+`غلط: T1 أفقي و T2 مائل، والتوازن الأفقي يعطي T1 = T2 cos 37° = 0.8 T2، فمستحيل يتساوون.`],
+{img:'fig/m10.png'}),
+
+Q(`A car is moving in a horizontal circular racetrack at a constant speed. The car has:`,
+['nonzero radial and zero tangential components of acceleration','nonzero radial and tangential components of acceleration','zero radial and nonzero tangential components of acceleration','zero acceleration','None of the above'],0,
+[`السرعة ثابتة (المقدار) ← التسارع المماسي a_t = 0.`,`الاتجاه يتغير باستمرار (دائرة) ← فيه تسارع مركزي a_r = v²/r ≠ 0.`],
+[`صح: radial ≠ 0 و tangential = 0.`,
+`غلط: التسارع المماسي يغير مقدار السرعة، والسرعة هنا ثابتة.`,
+`غلط: معكوسة. الحركة الدائرية لازم فيها تسارع مركزي.`,
+`غلط: السرعة (متجه) اتجاهها يتغير، فالتسارع مو صفر.`,
+`غلط: الخيار الأول صح.`]),
+
+Q(`Consider a conical pendulum with a mass m, attached to a string of length L. The mass executes uniform circular motion in the horizontal plane of a radius R = 3 m. If θ = 45 degree, then the period T of the motion (in s) is:`,
+['3.98','3.44','2.81','2','More information is required to solve the problem.'],1,
+[`على الكتلة: التوتر T والوزن.`,`$عمودي: T cos θ = m g`,`$أفقي: T sin θ = m v² / R`,`بالقسمة: [[tan θ = v² / (g R)]] ← [[v² = g R tan 45° = 10 × 3 × 1 = 30]]`,`$v = √30 = 5.48 m/s`,`$T = 2π R / v = 2π (3) / 5.48 = 3.44 s`],
+[`غلط: ما يطلع من T = 2πR/v بقيمة v الصحيحة.`,
+`صح: T = 2π√(R/(g tanθ)) = 2π√0.3 = 3.44 s.`,
+`غلط: ما يطلع من الطريقة الصحيحة.`,
+`غلط: ما يطلع من الطريقة الصحيحة.`,
+`غلط: المعلومات كافية. الكتلة m تروح، وطول الحبل L مو لازم لأن R و θ معطيين.`],
+{img:'fig/m12.png'}),
+
+Q(`A roller coaster features a loop-the-loop where the car and rider are completely upside down at the top of the loop. Given the radius of the loop can be 20 m, what is the minimum speed (in m/s) the car must have to ensure the rider does not fall out while upside down at the top?`,
+['10','12.2','14.1','15.8','17.3'],2,
+[`أقل سرعة عند القمة: القوة العمودية N = 0 ويبقى الوزن بس يعطي التسارع المركزي.`,`$m g = m v² / R`,`$v = √(g R) = √(10 × 20) = √200 = 14.1 m/s`],
+[`غلط: عند 10 m/s يكون v²/R = 5 أقل من g = 10، فالراكب يطيح من الكرسي.`,
+`غلط: v²/R = 7.4 أقل من g، فما يكفي.`,
+`صح: √(gR) = 14.1 m/s بالضبط، وتحتها يطيح الراكب.`,
+`غلط: بهالسرعة يمسك الراكب بس مو أقل سرعة، السؤال يبي minimum.`,
+`غلط: نفس الشي، تكفي بس مو الأقل.`],
+{img:'fig/m13.png'}),
+
+Q(`A man is applying a force of F = (6i − 2j) N on a box to displace it from ri = (2i + j) m to rf = (4i + 3j) m in xy-plane. Find the work done (in J) by that force on the box.`,
+['2','4','6','8','12'],3,
+[`الإزاحة: [[Δr = rf − ri = (4−2) i + (3−1) j = 2i + 2j]]`,`$W = F · Δr = (6)(2) + (−2)(2) = 12 − 4 = 8 J`],
+[`غلط: ما يطلع من F·Δr.`,`غلط: ما يطلع من F·Δr.`,`غلط: ما يطلع من F·Δr.`,
+`صح: 12 − 4 = 8 J.`,
+`غلط: 12 J هو شغل مركبة x بس (6 × 2)، نسيت شغل مركبة y السالب (−2 × 2 = −4).`]),
+
+Q(`An object of mass 1.0 kg moves along the x-axis from x = 0.0 m to x = 4.0 m under the influence of a varying force shown in the graph. If at x = 0.0 m, the object's speed was 3.2 m/s, what will be its speed (in m/s) when it is at x = 4.0 m:`,
+['3.8','3.6','3.5','3.4','3.2'],0,
+[`نستخدم work–energy theorem: [[W_net = ΔKE]].`,`الشغل = المساحة (فوق المحور موجبة، تحته سالبة):`,`$0→2: ½(2)(8) = +8   2→3: −½(1)(4) = −2   3→4: (1)(−4) = −4`,`$W = 8 − 2 − 4 = +2 J`,`$KE_i = ½(1)(3.2)² = 5.12 J`,`$KE_f = 5.12 + 2 = 7.12 J  ←  v = √(2 × 7.12 / 1) = 3.77 ≈ 3.8 m/s`],
+[`صح: 3.77 ≈ 3.8 m/s.`,
+`غلط: v = 3.6 تعطي KE = 6.48 J، يعني شغل 1.36 J بس، والشغل الفعلي 2 J.`,
+`غلط: v = 3.5 تعطي KE = 6.13 J، يعني شغل 1.0 J.`,
+`غلط: v = 3.4 تعطي شغل 0.64 J.`,
+`غلط: 3.2 تعني الشغل الكلي صفر (السرعة ما تغيرت)، بس الشغل الصافي +2 J.`],
+{img:'fig/m15.png'}),
+
+Q(`A 40.0 kg child on a swing starts from point A from rest with angle θ = 37° and swings through the lowest point at B. If the swing length l = 2.0 m, then the work done (in J) by the tension (radial force) in the rope as the child moves from point A to point B is:`,
+['7','0','8','9','11'],1,
+[`الشغل: [[W = F · d]]، والتوتر دايماً على امتداد الحبل (شعاعي).`,`حركة الطفل مماسية للقوس، يعني عمودية على الحبل في كل لحظة.`,`$زاوية 90° ← W = T d cos 90° = 0`,`الذي يغير الطاقة هو شغل الجاذبية بس (+160 J)، والتوتر ما يشتغل شغل.`],
+[`غلط: ما في أي شغل بقيمة موجبة من التوتر.`,
+`صح: التوتر ⟂ الإزاحة ← W = 0.`,
+`غلط: نفس السبب.`,
+`غلط: نفس السبب.`,
+`غلط: نفس السبب.`],
+{img:'fig/m16.png'}),
+
+Q(`A 5 kg block is held compressing a spring with k = 2000 N/m a distance x = 0.3 m. The block is released from rest and moves along the smooth track shown. What is the maximum height hmax in m reached by the block?`,
+['0.2','0.8','1.8','3.2','5.0'],2,
+[`المسار أملس ← الطاقة محفوظة: طاقة النابض تتحول لطاقة وضع.`,`$½ k x² = m g h`,`$½ (2000)(0.3)² = 5 (10) h`,`$90 = 50 h  ←  h = 1.8 m`],
+[`غلط: h = 0.2 m تعني طاقة mgh = 10 J بس، والنابض مخزن 90 J.`,
+`غلط: h = 0.8 m تعني 40 J.`,
+`صح: h = 90/50 = 1.8 m.`,
+`غلط: h = 3.2 m تحتاج 160 J.`,
+`غلط: h = 5 m تحتاج 250 J.`],
+{img:'fig/m17.png'}),
+
+Q(`Two objects, one of mass m and the other of mass 2m, are dropped from the top of a building. When they hit the ground:`,
+['both of them will have the same kinetic energy.','the heavier one will have twice the kinetic energy of the lighter one.','the heavier one will have four times the kinetic energy of the lighter one.','the heavier one will have √2 times the kinetic energy of the lighter one.','more information is needed to answer the question.'],1,
+[`الطاقة محفوظة: [[KE = m g h]]. الارتفاع h نفسه والـ g نفسه.`,`$KE₁ = m g h ,   KE₂ = (2m) g h = 2 KE₁`,`الأثقل عنده ضعف الطاقة الحركية. (السرعة نفسها √(2gh) للاثنين، بس KE تتناسب مع الكتلة.)`],
+[`غلط: السرعة هي اللي تتساوى، مو الطاقة الحركية. الكتلة تدخل في KE = ½mv².`,
+`صح: KE ∝ m مع نفس السرعة، فالضعف.`,
+`غلط: أربع أضعاف ستكون لو KE تتناسب مع m²، بس تتناسب مع m.`,
+`غلط: KE تتناسب مع الكتلة مباشرة (KE = mgh)، مو مع جذرها.`,
+`غلط: المعلومات كافية، الارتفاع نفسه والـ g نفسه.`]),
+
+Q(`A rubber ball of mass 0.1 kg is moving horizontally at 5 m/s when it strikes a vertical wall and rebounds in the opposite direction with the same speed. The collision takes 0.01 seconds. What is the magnitude of the average force (in N) exerted by the wall on the ball?`,
+['100','200','300','400','0'],0,
+[`الـ impulse = التغير في الزخم. الكرة تنعكس، فالسرعة تتغير من +5 إلى −5.`,`$Δp = m(v_f − v_i) = 0.1 (−5 − 5) = −1.0 kg·m/s`,`$F = Δp / Δt = 1.0 / 0.01 = 100 N`],
+[`صح: |Δp| = 1.0 ← F = 100 N.`,
+`غلط: 200 N ما تطلع إلا لو Δp = 2 kg·m/s، يعني ضاعفت الزخم بالغلط.`,
+`غلط: ما يطلع من الطريقة الصحيحة.`,
+`غلط: ما يطلع من الطريقة الصحيحة.`,
+`غلط: الزخم يتغير (يعكس اتجاهه)، فالقوة مو صفر.`]),
+
+Q(`A block of mass m1 = 1 kg is moving to the right with a speed of v1 = 5 m/s on a frictionless horizontal table. It collides head-on elastically with a stationary block of mass m2 = 9 kg. What is the speed (in m/s) of the second block (m2) after the collision?`,
+['0.4','0.6','0.8','1.0','1.4'],3,
+[`اصطدام مرن مع كتلة ساكنة، نستخدم القانون:`,`$v2' = 2 m1 v1 / (m1 + m2) = 2 (1)(5) / 10 = 1.0 m/s`,`تأكيد: v1' = (m1−m2)/(m1+m2) × v1 = −4 m/s.`,`الزخم: [[5 = 1(−4) + 9(1) = 5 ✓]]، والطاقة: [[12.5 = 8 + 4.5 ✓]].`],
+[`غلط: ما يطلع من قانون الاصطدام المرن.`,
+`غلط: ما يطلع من القانون.`,
+`غلط: ما يطلع من القانون.`,
+`صح: 2m1v1/(m1+m2) = 1.0 m/s.`,
+`غلط: ما يطلع من القانون. (ملاحظة: لو الكتلتين التصقوا (inelastic) تطلع 0.5 m/s، مو هذا الاصطدام.)`]),
+
+Q(`A car (A) heading north collides at an intersection with another car (B) of the same mass heading east. If they stick together and travel at 32 m/s at 37° North of East just after the collision, how fast (in m/s) was the car (B) initially traveling?`,
+['33.6','36.0','38.4','40.8','53.2'],2,
+[`الاصطدام التحامي (perfectly inelastic) ← الزخم محفوظ بكل محور، والكتلتان متساويتان (m و m).`,`الكتلة بعد الاصطدام = 2m، وسرعتها 32 m/s بزاوية 37° شمال الشرق.`,`المحور x: [[m v_x = 2m (32 cos 37°) = 2m (25.6)]] ← [[v_x = 51.2 m/s]]`,`المحور y: [[m v_y = 2m (32 sin 37°) = 2m (19.2)]] ← [[v_y = 38.4 m/s]]`,`حسب الرسمة: السيارة B هي اللي تتحرك للشمال (السهم V_B لفوق)، فسرعتها 38.4 m/s. أما السيارة A فتتحرك شرق بـ 51.2 m/s.`],
+[`غلط: ما يطلع من توزيع الزخم.`,
+`غلط: ما يطلع من توزيع الزخم.`,
+`صح: 2 × 32 × sin 37° = 38.4 m/s (سرعة السيارة الي تتحرك شمال حسب الرسمة).`,
+`غلط: ما يطلع من توزيع الزخم.`,
+`غلط: 32/sin 37° = 53.3، يعني قسمت بدل ما تضرب في 2m/m. الصح: v_y = 2 × 32 sin 37°.`],
+{img:'fig/m21.png',warn:`النص يقول إن A متجهة شمال و B شرق، لكن الرسمة تبين العكس (V_A شرق، V_B شمال). الجواب 38.4 هو الوحيد الموجود بالخيارات (يتطابق مع الرسمة). لو أخذنا النص حرفياً (B شرق) يطلع 51.2 وهو مو موجود بين الخيارات. فالمقصود الرسمة.`}),
+
+Q(`A wheel rotates with a constant angular acceleration of 4.0 rad/s². If the angular speed of the wheel is 2.00 rad/s at ti = 0, through what angular displacement (in degree) does the wheel rotate in 2.00 s?`,
+['516','630','688','745','802'],2,
+[`تسارع زاوي ثابت:`,`$Δθ = ω0 t + ½ α t² = 2(2) + ½(4)(2)² = 4 + 8 = 12 rad`,`السؤال يبي بالدرجات: `,`$Δθ = 12 × (180/π) = 12 × 57.3 = 688°`],
+[`غلط: 516° = 9 rad، يعني ما تطلع من القانون.`,
+`غلط: 630° = 11 rad.`,
+`صح: 12 rad = 687.5° ≈ 688°.`,
+`غلط: 745° = 13 rad.`,
+`غلط: 802° = 14 rad.`]),
+
+Q(`An object rotates around a fixed axis at an initial rate of 20 revolutions per minute. If it experiences a constant angular acceleration of 6 rad/s², what will its angular velocity (in rad/s) be after 30 seconds?`,
+['62.1','92.1','122.1','152.1','182.1'],4,
+[`أول شي نحول الوحدات: 20 rpm إلى rad/s:`,`$ω0 = 20 × 2π / 60 = 2.094 rad/s`,`$ω = ω0 + α t = 2.094 + 6(30) = 182.1 rad/s`],
+[`غلط: يطلع لو t = 10 s بدل 30 s (2.09 + 60).`,
+`غلط: يطلع لو t = 15 s (2.09 + 90).`,
+`غلط: يطلع لو t = 20 s.`,
+`غلط: يطلع لو t = 25 s.`,
+`صح: t = 30 s ← 2.094 + 180 = 182.1 rad/s.`]),
+
+Q(`A turbine blade rotates with angular velocity ω(t) = (2.0 − 2.4t²) rad/s. What is the angular acceleration of the blade (in rad/s²) at t = 5 s?`,
+['−24','−48','−72','−96','−120'],0,
+[`التسارع الزاوي = مشتقة السرعة الزاوية:`,`$α = dω/dt = −4.8 t`,`$α(5) = −4.8 × 5 = −24 rad/s²`],
+[`صح: −4.8 × 5 = −24.`,
+`غلط: −48 هي −4.8 t عند t = 10 s.`,
+`غلط: −72 عند t = 15 s.`,
+`غلط: −96 عند t = 20 s.`,
+`غلط: −120 تطلع لو ضربت 4.8 في t² (25) بدل t، يعني اشتقاق غلط.`]),
+];
+
+const D25=[
+Q(`Which of the following quantities is NOT a vector quantity?`,['Power','Impulse','Momentum','Angular velocity'],0,
+[`الكمية المتجهة لها مقدار واتجاه. الـ <b>Power</b> = شغل ÷ زمن، والشغل dot product، فهي scalar.`],
+[`صح: القدرة scalar (مقدار بس).`,`غلط: Impulse = F·Δt، متجه باتجاه القوة.`,`غلط: Momentum = mv، متجه باتجاه السرعة.`,`غلط: السرعة الزاوية متجه (اتجاهه على محور الدوران).`]),
+Q(`The figure shows a graph of vx versus t for an object that starts from rest and moves along a straight road. What is the magnitude of object’s average acceleration (in m/s²) for the time interval t = 6-10 s?`,['−1','0','1','2'],2,
+[`من الرسمة: [[v(6) = 8]] و [[v(10) = 4 m/s]].`,`$a_avg = Δv/Δt = (4 − 8)/(10 − 6) = −1 m/s²`,`السؤال يبي <b>magnitude</b> (المقدار) ← 1 m/s².`],
+[`غلط: −1 هي التسارع مع الإشارة، بس السؤال يبي المقدار.`,`غلط: الصفر يعني السرعة ما تغيرت، وهي نزلت من 8 إلى 4.`,`صح: |−1| = 1 m/s².`,`غلط: 2 يطلع لو قسمت فرق السرعة 4 على 2 بدل 4 ثواني.`],{img:'fig/n2.png'}),
+Q(`At t = 0, a particle is thrown vertically upward from ground level and returns to the same point of projection. Which graph correctly represents the variation of the particle’s velocity with time?`,['a','b','c','d'],2,
+[`يبدأ بسرعة موجبة (لفوق) أكبر ما يكون، والتسارع ثابت [[−g]] ← خط مستقيم نازل يقطع الصفر (القمة) ويصير سالب.`],
+[`غلط: السرعة ما تبدأ من صفر، الجسم انرمى بسرعة ابتدائية.`,`غلط: سرعة ثابتة يعني بدون جاذبية.`,`صح: خط مستقيم من v0 إلى −v0.`,`غلط: السرعة ترتفع من صفر وما تصير سالبة أبداً.`],{img:'fig/n3.png'}),
+Q(`A dog runs at a constant speed of 10 m/s with a distance d = 35 m behind a cat moving at constant speed of 5 m/s. How long (in s) will it take the dog to catch the cat?`,['4','5','6','7'],3,
+[`الكلب يقرّب من القطة بالسرعة النسبية [[10 − 5 = 5 m/s]].`,`$t = 35 / 5 = 7 s`,`أو: [[10t = 35 + 5t]].`],
+[`غلط: عند t=4 الكلب 40 والقطة 55 m.`,`غلط: عند t=5 الكلب 50 والقطة 60 m.`,`غلط: عند t=6 الكلب 60 والقطة 65 m.`,`صح: الاثنين عند 70 m.`],{img:'fig/n4.png'}),
+Q(`A particle starts from the origin at t = 0 with a velocity of (14i − 12j) m/s and moves in the xy plane with a constant acceleration of a = (3.0i + 6.0j) m/s². What is the particle’s speed (in m/s) at t = 2 s?`,['16','18','20','22'],2,
+[`$v = v0 + a t`,`$vx = 14 + 3(2) = 20 ,  vy = −12 + 6(2) = 0`,`$speed = √(20² + 0²) = 20 m/s`],
+[`غلط: ما يطلع من المركبتين (20 , 0).`,`غلط: ما يطلع من المركبتين.`,`صح: vy صارت صفر فالمقدار 20.`,`غلط: ما يطلع من المركبتين.`]),
+Q(`A projectile is fired from ground level with initial velocity of 100 m/s at an angle of 37°. What is the maximum height (in m) reached by the projectile?`,['180','405','720','1125'],0,
+[`$v0y = 100 sin 37° = 60 m/s`,`$H = v0y² / 2g = 3600 / 20 = 180 m`],
+[`صح: 60²/20 = 180 m.`,`غلط: ما يطلع من v0y²/2g.`,`غلط: ما يطلع من v0y²/2g.`,`غلط: ما يطلع من v0y²/2g.`]),
+Q(`A plane is flying horizontally at constant speed v of 50 m/s at height of 80 m above the ground. If the plane releases a missile, where will it land on the ground (find x in m)?`,['80','120','160','200'],3,
+[`الصاروخ يبدأ بسرعة أفقية 50 وبدون سرعة عمودية.`,`$80 = ½ (10) t²  →  t = 4 s`,`$x = v t = 50 × 4 = 200 m`],
+[`غلط: 80 هو الارتفاع، مو المسافة الأفقية.`,`غلط: يعني t = 2.4 s، والزمن 4 s.`,`غلط: يعني t = 3.2 s.`,`صح: 50 × 4 = 200 m.`],{img:'fig/n7.png'}),
+Q(`A mass m = 3 kg is hung from the ceiling of an elevator, as shown in the figure. If the elevator moves upward with an acceleration a = 2 m/s², what is the magnitude of the tension T in the string (in N)?`,['24','36','48','60'],1,
+[`Elevator Rule: التسارع لفوق ← [[T = m(g + a)]]`,`$T = 3 (10 + 2) = 36 N`],
+[`غلط: 24 = 3(10−2)، هذا لو التسارع لتحت.`,`صح: 3 × 12 = 36 N.`,`غلط: ما يطلع من m(g+a).`,`غلط: 60 = 3 × 20، التسارع 2 مو 10.`],{img:'fig/n8.png'}),
+Q(`Two blocks of masses m1 = 2 kg and m2 = 4 kg are held in equilibrium (at rest) on a frictionless inclined plane. What is the magnitude of the tension (in N) between the two blocks?`,['24','36','48','60'],0,
+[`الحبل اللي بين الكتلتين يشيل بس [[m2]] (اللي تحته).`,`$T = m2 g sin 37° = 4(10)(0.6) = 24 N`],
+[`صح: 4 × 10 × 0.6 = 24 N.`,`غلط: 36 = (2+4)×10×0.6، هذا توتر الحبل الأعلى المربوط بالجدار، مو بين الكتلتين.`,`غلط: 48 = (2+4)×10×0.8، استخدمت cos ومجموع الكتلتين.`,`غلط: 60 وزن الكتلتين كلهم.`],{img:'fig/n9.png'}),
+Q(`A child is attached to the wall of a rotating cylindrical container with a radius of r = 3 m. If the coefficient of static friction between the child and the wall is μs = 0.4, what is the minimum speed (in m/s) at which the cylinder must rotate so that the child remains against the wall and does not fall?`,['6.1','7.1','8.7','10'],2,
+[`الـ normal من الجدار هو القوة المركزية: [[N = m v²/r]].`,`الاحتكاك يشيل الوزن: [[μ N = m g]]`,`$v = √(g r / μ) = √(10×3/0.4) = √75 = 8.66 ≈ 8.7 m/s`],
+[`غلط: بهالسرعة μN = 0.4·m·(6.1²/3) = 5m أقل من mg = 10m، فيطيح.`,`غلط: μN = 6.7m أقل من 10m، يطيح.`,`صح: أقل سرعة تثبته.`,`غلط: يثبت بس مو أقل سرعة.`],{img:'fig/n10.png'}),
+Q(`A 20 kg mass is attached to a light spring with a spring constant (k = 480 N/m) that passes over a massless, frictionless pulley, as shown. The mass is released from rest when the spring is unstretched. What is the speed (in m/s) of the mass after it has moved downward by 0.8 m?`,['3.1','2.5','1.8','0.8'],3,
+[`حفظ الطاقة: طاقة الوضع اللي نقصت = طاقة النابض + الحركة.`,`$m g d = ½ k d² + ½ m v²`,`$160 = 153.6 + 10 v²`,`$v² = 0.64  →  v = 0.8 m/s`],
+[`غلط: ما يطلع من معادلة الطاقة.`,`غلط: ما يطلع من معادلة الطاقة.`,`غلط: ما يطلع من معادلة الطاقة.`,`صح: v = 0.8 m/s.`],{img:'fig/n11.png'}),
+Q(`A block of mass m = 2 kg compresses a spring with force constant k = 7000 N/m by a distance x = 0.1 m on a rough surface, as shown in the figure. The block is then released from rest and goes through a vertical loop of radius r = 0.5 m. If the speed of the block at the top of the loop (point B) is vB = 3 m/s, what is the work done (in J) by friction as the block moves from point A to B?`,['−13.5','−11','−8.5','−6'],3,
+[`$Wf = E_B − E_A`,`$E_A = ½ k x² = ½(7000)(0.01) = 35 J`,`$E_B = ½ m v² + m g (2r) = 9 + 20 = 29 J`,`$Wf = 29 − 35 = −6 J`],
+[`غلط: ما يطلع من E_B − E_A = 29 − 35.`,`غلط: ما يطلع.`,`غلط: ما يطلع.`,`صح: −6 J.`],{img:'fig/n12.png'}),
+Q(`An apple of mass 0.2 kg falls from rest from a tree limb of height h. If the apple hits the ground with a kinetic energy of 10.2 J, what is the height h (in m) that it fell from?`,['6.3','5.1','3.2','1.8'],1,
+[`$m g h = KE  →  h = 10.2 / (0.2×10) = 5.1 m`],
+[`غلط: تحتاج KE = 12.6 J.`,`صح: 5.1 m.`,`غلط: تعطي KE = 6.4 J.`,`غلط: تعطي KE = 3.6 J.`],{img:'fig/n13.png'}),
+Q(`A ball of 0.2 kg slides on a frictionless loop as shown. If the ball is released from rest from point A at height h = 6 m, what is the magnitude of the normal force (in N) on the ball at point B?`,['2','4','6','8'],0,
+[`B أعلى الحلقة وارتفاعها [[2r = 4 m]].`,`$v² = 2 g (6 − 4) = 40`,`عند القمة: [[N + mg = m v²/r]]`,`$N = 0.2×40/2 − 0.2×10 = 4 − 2 = 2 N`],
+[`صح: N = 2 N.`,`غلط: 4 = mv²/r بس، نسيت تطرح mg.`,`غلط: 6 = mv²/r + mg، الوزن والـ normal بنفس الاتجاه عند القمة.`,`غلط: ما يطلع من القانون.`],{img:'fig/n14.png'}),
+Q(`A ball of mass m = 0.7 kg strikes a wall with a speed of 10 m/s and bounces back with a speed of 6 m/s. If the collision with wall lasted 0.1 s, then what is the magnitude of the average force (in N) exerted by the wall on the ball?`,['64','80','96','112'],3,
+[`$Δp = 0.7 (10 + 6) = 11.2 kg·m/s`,`$F = Δp/Δt = 11.2/0.1 = 112 N`],
+[`غلط: ما يطلع من Δp = 11.2.`,`غلط: ما يطلع.`,`غلط: ما يطلع.`,`صح: 112 N. السرعتين تنجمع لأن الاتجاه انعكس (طرحها يعطي 28 N، غلط).`],{img:'fig/n15.png'}),
+Q(`An arrow of mass m = 30 g and speed 150 m/s enters a target of mass M = 5 kg at rest, as shown in the figure. If the arrow emerges from the other side of the target with a velocity 100 m/s, what is the target’s speed (in m/s) just after the collision?`,['0.3','0.4','0.5','0.6'],0,
+[`حفظ الزخم: [[m v = m v' + M V]]`,`$0.03(150) = 0.03(100) + 5 V`,`$V = 1.5/5 = 0.3 m/s`],
+[`صح: 0.3 m/s.`,`غلط: ما يحفظ الزخم.`,`غلط: 0.5 هي الإجابة لو كتلة السهم 50 g.`,`غلط: ما يحفظ الزخم.`],{img:'fig/n16.png'}),
+Q(`A car (A) of mA = 800 kg is moving with vA = 20 m/s along the x-direction collided at an intersection with car (B) of mass mB = 1200 kg, that was moving with vB = 20 m/s along the y-direction. If the collision is perfectly inelastic, what is the final speed (in m/s) of the two cars after collision?`,['8.54','10','12','14.4'],3,
+[`$px = 800×20 = 16000 ,  py = 1200×20 = 24000`,`$v = √(16000² + 24000²) / 2000 = √(8² + 12²) = 14.4 m/s`],
+[`غلط: ما يطلع من جمع الزخم كمتجهات.`,`غلط: ما يطلع.`,`غلط: 12 هي المركبة y بس.`,`صح: 14.4 m/s.`],{img:'fig/n17.png'}),
+Q(`Two identical balls collide and move apart as shown in the diagram. The first ball was moving along the x-axis with a velocity of 8 m/s, while the second ball was initially at rest. After the collision, the two balls moved apart, making equal angles with the x-axis (θ = 37°). What is the speed v1f (in m/s) of the first ball after the collision?`,['2.50','3.75','5.00','6.25'],2,
+[`محور y: [[v1 sin37 = v2 sin37]] ← [[v1 = v2]].`,`محور x: [[8 = v1 cos37 + v2 cos37 = 1.6 v1]]`,`$v1 = 8/1.6 = 5.00 m/s`],
+[`غلط: ما يحفظ الزخم بمحور x.`,`غلط: ما يحفظ الزخم.`,`صح: 5 m/s.`,`غلط: 6.25 = 5/0.8، قسمت على cos مرة زيادة.`],{img:'fig/n18.png'}),
+Q(`A block (1) of mass m1 = 2m is moving with a speed v1 collides with a resting block (2) of mass m2 = m. After the collision the two blocks stick together and move as one body, reaching a maximum height of 0.6 m up a frictionless track. What is the initial speed v1 (in m/s) of block (1) before collision?`,['3.0','5.2','6.0','7.35'],1,
+[`بعد الالتصاق: [[V = √(2gh) = √12 = 3.46 m/s]]`,`الزخم: [[2m v1 = 3m V]]`,`$v1 = 1.5 × 3.46 = 5.2 m/s`],
+[`غلط: ما يطلع من الخطوتين.`,`صح: 5.2 m/s.`,`غلط: ما يطلع من الخطوتين.`,`غلط: ما يطلع. (لاحظ 3.46 هي V بعد الاصطدام، مو v1.)`],{img:'fig/n19.png'}),
+Q(`An object moves in uniform circular motion from point A to point B, as shown. If the angle θ = 37° and R = 1 m, what is the distance the object has travelled (in m)?`,['0.524','0.646','0.785','0.925'],1,
+[`المسافة = طول القوس [[s = R θ]] و θ لازم بالراديان.`,`$θ = 37 × π/180 = 0.646 rad`,`$s = 1 × 0.646 = 0.646 m`],
+[`غلط: 0.524 = 30°.`,`صح: 0.646 m.`,`غلط: 0.785 = 45°.`,`غلط: 0.925 = 53°.`],{img:'fig/n20.png',c10:1}),
+Q(`A disk is rotating at a constant angular velocity (ω). Which statement of the following is true about the translational velocity (v) at the points A and B located on the disk?`,['vB > vA','vB = vA','vA > vB','vB = 2vA'],2,
+[`$v = r ω`,`ω نفسها لكل نقاط القرص، وA أبعد عن المركز من B ← [[vA > vB]].`],
+[`غلط: B أقرب للمركز، سرعتها أقل.`,`غلط: ω متساوية بس v تعتمد على r.`,`صح: r_A أكبر.`,`غلط: عكس الصح، وما عندنا إن المسافة ضعف بالضبط.`],{img:'fig/n21.png',c10:1}),
+Q(`If the angular position of an object varies with time according to θ(t) = 2 − 3t + 4t², then what is the average angular velocity (in rad/s) of the object between t = 1 s to t = 2 s?`,['9','13','17','21'],0,
+[`$θ(1) = 3 ,  θ(2) = 12`,`$ω_avg = Δθ/Δt = (12 − 3)/1 = 9 rad/s`],
+[`صح: 9 rad/s.`,`غلط: 13 = ω اللحظية عند t=2 (−3+8t)، بس السؤال يبي المتوسط.`,`غلط: ما يطلع من Δθ/Δt.`,`غلط: ما يطلع.`],{c10:1}),
+Q(`A wheel starts from rest and rotates about its fixed centre at a uniform rate of 2 rad/s². What is the wheel’s angular velocity (in rad/s) after it makes 5 revolutions?`,['11.2','15.8','19.4','22.4'],0,
+[`$Δθ = 5 × 2π = 31.4 rad`,`$ω² = 0 + 2 α Δθ = 4 × 31.4 = 125.7`,`$ω = 11.2 rad/s`],
+[`صح: 11.2 rad/s.`,`غلط: تعادل 10 دورات.`,`غلط: تعادل 15 دورة.`,`غلط: تعادل 20 دورة.`],{c10:1}),
+Q(`A disc of radius R = 2 m is rotating at an angular velocity of ω = 10 rad/s when it slows down and comes to rest in 10 s. What is the magnitude of the tangential acceleration (in m/s²) of a point located on the wheel’s rim?`,['0.50','0.67','1.0','2.0'],3,
+[`$α = (0 − 10)/10 = −1 rad/s²`,`$|a_t| = R |α| = 2 × 1 = 2.0 m/s²`],
+[`غلط: 0.5 = 1/2، قسمت على R.`,`غلط: ما يطلع من Rα.`,`غلط: 1.0 هي α، مو a_t.`,`صح: 2.0 m/s².`],{img:'fig/n24.png',c10:1}),
+];
+
+/* ===== figures redrawn from the 2018 and Dec 2024 papers ===== */
+const G='#1F4A32';
+const svg=(w,h,b)=>`<svg class="qimg" viewBox="0 0 ${w} ${h}" style="width:100%;max-width:${w}px;max-height:none" direction="ltr" fill="none" stroke="${G}" stroke-width="2" font-family="Rubik,sans-serif" font-size="14">${b}</svg>`;
+const tx=(x,y,t,a)=>`<text x="${x}" y="${y}" fill="${G}" stroke="none" text-anchor="${a||'middle'}">${t}</text>`;
+const ln=(x1,y1,x2,y2,d)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"${d?' stroke-dasharray="5 4"':''}/>`;
+const bx=(x,y,w,h,t)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#E9D4B6"/>`+(t?tx(x+w/2,y+h/2+5,t):'');
+const dot=(x,y,t,dx,dy)=>`<circle cx="${x}" cy="${y}" r="7" fill="${G}"/>`+(t?tx(x+(dx||0),y+(dy||-14),t):'');
+const hatch=(x,y,w)=>{let o=ln(x,y,x+w,y);for(let i=x+6;i<x+w;i+=12)o+=`<line x1="${i}" y1="${y}" x2="${i-6}" y2="${y+7}" stroke-width="1"/>`;return o};
+const SVG={
+Q4:()=>{const P={a:'M10 30H105',b:'M10 15L105 105',c:'M10 90H105',d:'M10 60L45 20L105 100',e:'M10 100L50 20L105 80'};
+ return svg(440,300,Object.keys(P).map((k,i)=>`<g transform="translate(${(i%3)*145},${Math.floor(i/3)*150})">${ln(10,10,10,120)}${ln(10,60,120,60)}${tx(18,14,'v','start')}${tx(122,75,'t')}<path d="${P[k]}" stroke-width="3"/>${tx(65,142,'('+k+')')}</g>`).join(''))},
+Q8:()=>{const h=40,y=110;return svg(440,230,`${ln(20,20,420,20)}${ln(20,13,420,13)}${ln(40,20,160,y)}${ln(160,y,280,y)}${ln(280,y,400,20)}${ln(160,y,160,165)}${ln(280,y,280,165)}${bx(135,165,50,42,'M')}${bx(255,165,50,42,'M')}${tx(84,39,'37°')}${tx(356,39,'37°')}${tx(86,82,'1')}${tx(220,100,'2')}${tx(354,82,'3')}`)},
+Q9:()=>svg(440,150,`${hatch(20,120,400)}<path d="M25 85H80" stroke-width="3"/><path d="M70 78L84 85L70 92" />${tx(45,70,'P')}${bx(85,60,80,60,'1: 2 kg')}${bx(165,50,95,70,'2: 3 kg')}${bx(260,35,120,85,'3: 5 kg')}`),
+Q12:()=>{const X=t=>60+t*55,Y=f=>130-f*8;let o=ln(X(0),10,X(0),200)+ln(X(0),Y(0),X(6.6),Y(0))+tx(30,18,'F (N)')+tx(X(6.8),Y(0)+5,'t (s)');
+ for(const t of[1,2,3,4,5,6])o+=tx(X(t),Y(0)+16,t);for(const f of[12,6,-6]){o+=tx(42,Y(f)+5,f)+ln(X(0),Y(f),X(6),Y(f),1)}
+ return svg(470,210,o+`<path d="M${X(0)} ${Y(12)}H${X(4)}" stroke-width="4"/><path d="M${X(4)} ${Y(-6)}H${X(6)}" stroke-width="4"/>`+ln(X(4),Y(12),X(4),Y(-6),1)+ln(X(6),Y(0),X(6),Y(-6),1))},
+Q13:()=>svg(380,220,`${hatch(20,100,240)}${bx(90,60,70,40,'2 kg')}${ln(160,80,268,80)}<circle cx="268" cy="94" r="14"/>${ln(260,100,268,94)}${ln(282,94,282,150)}${bx(257,150,50,45,'3 kg')}`),
+Q16:()=>svg(440,190,`<path d="M20 30C80 30 90 160 190 160H420" stroke-width="3"/>${hatch(190,163,230)}${ln(420,110,420,160)}<path d="M420 145H400l-6 -12l-12 24l-12 -24l-12 24l-12 -24l-6 12h-14" />${bx(20,6,30,24,'m')}${ln(8,30,8,160,1)}${ln(8,160,190,160,1)}${tx(20,100,'h','start')}`),
+Q21:()=>svg(440,150,`${hatch(20,110,400)}${bx(200,55,70,55,'2 kg')}<path d="M40 82H120" stroke-width="3"/><path d="M110 75L124 82L110 89"/><ellipse cx="135" cy="82" rx="9" ry="5" fill="${G}"/>${tx(85,68,'bullet')}`),
+Q22:()=>svg(440,110,`${ln(60,60,380,60,1)}${dot(60,60,'q₁')}${dot(300,60,'P')}${dot(380,60,'q₂')}${tx(180,90,'0.6 m')}${tx(340,90,'0.2 m')}`),
+Q23:()=>svg(320,250,`${ln(80,70,240,70,1)}${ln(80,70,80,210,1)}${dot(80,70,'A',-18,-6)}${dot(240,70,'q₁')}${dot(80,210,'q₂',-24,5)}${tx(160,58,'d')}${tx(94,145,'d')}`),
+Q24:()=>svg(440,100,`${ln(80,50,360,50,1)}${dot(80,50,'q₁')}${dot(360,50,'q₂')}${tx(220,80,'d')}`),
+F2Q21:()=>{const X=t=>60+t*55,Y=f=>170-f*.35;let o=ln(X(0),10,X(0),Y(0))+ln(X(0),Y(0),X(6.6),Y(0))+tx(30,16,'F (N)')+tx(X(6.6),Y(0)+30,'t (ms)');
+ for(const t of[0,1,2,3,4,5,6])o+=tx(X(t),Y(0)+16,t);for(const f of[200,400]){o+=tx(36,Y(f)+5,f)+ln(X(0),Y(f),X(6),Y(f),1)}
+ return svg(470,210,o+`<path d="M${X(0)} ${Y(0)}L${X(2)} ${Y(400)}H${X(4)}L${X(6)} ${Y(0)}" stroke-width="3"/>`)}
+};
+/* ===== chapters & exams ===== */
+F25.slice(21,24).forEach(q=>q.c10=1);
+F18.slice(21,24).forEach(q=>q.c111=1);
+const CHN=['Units & Measurements','Motion in 1D','Vectors','Motion in 2D','Laws of Motion','Circular Motion','Work & Energy','Conservation of Energy','Momentum & Collisions','Rotational Motion'];
+const CHA=['الوحدات والقياس','الحركة ببعد واحد','المتجهات','الحركة ببعدين','قوانين نيوتن والاحتكاك','الحركة الدائرية','الشغل والطاقة','حفظ الطاقة','الزخم والتصادم','الحركة الدورانية'];
+const CH=CHN.map((en,i)=>({id:'ch'+(i+1),g:'r',z:'CH',sy:i+1,ar:CHA[i],en:`Chapter ${i+1} · ${en}`,notes:NOTES[i+1],qs:[],laws:[]}));
+Object.assign(CH[9],{only:'only Phycs 101',laws:[],qs:CH10_Q.map(q=>Object.assign({},q)),sec:'أسئلة تدريبية على الشابتر (من إعدادنا، مو من امتحان)'});
+CH.push({id:'ch22',g:'r',z:'CH',sy:22,ar:'المجال الكهربائي',en:'Chapter 22 · Electric Field',only:'only Phycs 111',notes:NOTES[22],qs:C22,laws:[],sec:'أسئلة الشابتر'});
+const EX=(id,sy,z,ar,en,qs,only)=>({id,g:'x',ex:1,z,sy,ar,en,qs,laws:[],only});
+CH.push(EX('e16','16','JAN','فاينل الفصل الأول 2015/2016','PHYCS 101 · Final · 11 Jan 2016',Y16),
+ EX('e18','18','JAN','فاينل PHYCS111 · يناير 2018','PHYCS 111 · Final · 14 Jan 2018',F18),
+ EX('e23','23','JUN','فاينل الفصل الثاني 2022/2023','PHYCS 101 · Final · 7 Jun 2023',F23),
+ EX('e24a','24','F1','فاينل ديسمبر 2024 · Form 1','PHYCS 101 · Final · 22 Dec 2024 · Form 1',F24),
+ EX('e24b','24','F2','فاينل ديسمبر 2024 · Form 2','PHYCS 101 · Final · 22 Dec 2024 · Form 2',F2),
+ EX('e25a','25','MAY','فاينل مايو 2025','PHYCS 101 · Final · 21 May 2025',F25),
+ EX('e25b','25','DEC','فاينل ديسمبر 2025','PHYCS 101 · Final · 21 Dec 2025',D25));
+const $=s=>document.querySelector(s);
+let S={};try{S=JSON.parse(localStorage.getItem('phys101rev')||'{}')||{}}catch(e){S={}}
+const save=()=>{try{localStorage.setItem('phys101rev',JSON.stringify(S))}catch(e){}};
+const key=(c,i)=>c.id+'-'+i;
+const isMC=q=>Array.isArray(q.o);
+const badge=t=>t?`<span class="only">${t}</span>`:'';
+function stats(c){let n=0,d=0,ok=0;c.qs.forEach((q,i)=>{const v=S[key(c,i)];if(isMC(q)){n++;if(v!==undefined&&v!=='r'){d++;if(v===q.a)ok++}}});return{n,d,ok,all:c.qs.length}}
+function hero(){let d=0,ok=0,all=0;CH.forEach(c=>{const s=stats(c);d+=s.d;ok+=s.ok;all+=s.all});$('#stTot').textContent=all;$('#stDone').textContent=d;$('#stOk').textContent=ok;
+ const tile=c=>{const s=stats(c);return`<button class="tile${c.ex?' ex':''}${cur===c.id?' on':''}" data-c="${c.id}"><span class="z">${c.z}</span><span class="sy">${c.sy}</span>${badge(c.only)}<span class="nm">${c.ar}<span class="pr"><i style="width:${s.n?s.d/s.n*100:0}%"></i></span></span></button>`};
+ $('#tiles').innerHTML='<div class="th">١. مراجعة الشباتر</div>'+CH.filter(c=>c.g==='r').map(tile).join('')+'<div class="th">٢. الامتحانات السابقة</div>'+CH.filter(c=>c.g==='x').map(tile).join('')+`<button class="tile all" data-c="reset"><span class="z">↺</span><span class="sy">0</span><span class="nm">صفّر كل إجاباتي</span></button>`}
+const steps=a=>a.map(l=>l[0]==='$'?`<div class="m">${T(l.slice(1))}</div>`:`<p dir="rtl" class="rp">${T(l)}</p>`).join('');
+function solHTML(q,v){
+ let h='';
+ if(isMC(q)){
+  if(v!=='r')h+=v===q.a?'<div class="fb ok">صح عليك ✓</div>':`<div class="fb no">لا، اختيارك (${L[v]}) غلط. الجواب الصح (${L[q.a]}).</div>`;
+  h+='<h4>الحل</h4>';
+ }
+ h+=steps(q.s);
+ if(isMC(q)){
+  h+=`<div class="lt"><span class="ans">(${L[q.a]}) ${T(q.o[q.a])}</span></div><h4>ليش هذا صح والباقي غلط؟</h4><ul class="why">`+
+   q.why.map((w,j)=>`<li class="${j===q.a?'ok':j===v?'me':''}"><b class="k">(${L[j]})</b>${T(w)}</li>`).join('')+'</ul>';
+ }
+ if(q.warn)h+=`<div class="warn"><b>انتبه:</b> ${T(q.warn)}</div>`;
+ return h
+}
+function qHTML(c,q,i){
+ const v=S[key(c,i)],done=v!==undefined;
+ let h=`<article class="q" id="${key(c,i)}"><div class="qh"><span class="qn">${i+1}</span><div class="qb">${q.c10?badge('only Phycs 101'):''}${q.c111?badge('only Phycs 111'):''}<div class="qq">${q.svg?SVG[q.svg]():''}${q.img?`<img class="qimg" src="${q.img}" alt="رسمة السؤال ${i+1}" loading="lazy">`:''}<p>${T(q.q)}</p>`;
+ if(isMC(q))h+=`<div class="opts">${q.o.map((o,j)=>`<button class="opt${done?(j===q.a?' r':j===v?' w':''):''}" data-k="${key(c,i)}" data-j="${j}">${L[j]}) ${T(o)}</button>`).join('')}</div>`;
+ h+=`</div>`;
+ if(!done)h+=`<div class="act"><button class="ghost" data-show="${key(c,i)}">${isMC(q)?'وريني الحل بدون ما أجاوب':'حلها بنفسك، وبعدين اضغط: وريني الحل'}</button></div>`;
+ else h+=`<div class="sol">${solHTML(q,v)}</div>`;
+ return h+`</div></div></article>`
+}
+let cur=null;
+const scoreTxt=s=>`${s.ok} صح من ${s.n}`;
+function show(id,scroll){
+ const c=CH.find(x=>x.id===id)||CH[0];cur=c.id;
+ const s=stats(c);
+ let h=`<div class="chhead"><div><p class="brand" style="margin:0">${c.en}</p><h2>${c.ar} ${badge(c.only)}</h2></div><div class="score">${s.n?`<span>${scoreTxt(s)}</span><span class="bar"><i style="width:${s.ok/s.n*100}%"></i></span>`:''}${c.qs.length?`<button class="ghost" data-reset="${c.id}">${c.ex?'عيد الامتحان':'عيد الأسئلة'}</button>`:''}</div></div>`;
+ if(c.ex)h+=`<div class="exin"><img src="mascot.png" alt="" width="58" height="58"><div><b>امتحان فاينل سابق من تجميعة النجار 🔒</b><span>نفس ترتيب الأسئلة الأصلي. جاوب كأنك في الامتحان، وبعدين شوف الحل.</span></div></div>`;
+ if(c.notes)h+=`<h3 style="margin-top:18px">ملخص القوانين</h3><div class="notes">${c.notes.map((n,k)=>`<img src="notes/${n}.jpg" alt="ملخص ${c.en} صفحة ${k+1}" loading="lazy">`).join('')}</div>`;
+ if(c.sec&&c.qs.length)h+=`<div class="exsec"><h3 dir="rtl">${c.sec}</h3></div>`;
+ h+=c.qs.map((q,i)=>(q.sec?`<div class="exsec"><h3>${q.sec}</h3></div>`:'')+qHTML(c,q,i)).join('');
+ const k=CH.indexOf(c);
+ h+=`<div class="act" style="margin:18px 0 30px">${k>0?`<button class="ghost" data-go="${CH[k-1].id}">→ السابق: ${CH[k-1].ar}</button>`:''}${k<CH.length-1?`<button class="ghost" data-go="${CH[k+1].id}">التالي: ${CH[k+1].ar} ←</button>`:''}</div>`;
+ $('#chap').innerHTML=h;hero();
+ try{if(location.hash!=='#'+c.id)history.replaceState(null,'','#'+c.id)}catch(e){}
+ if(scroll)$('#chap').scrollIntoView();
+}
+function refreshQ(k){const p=k.lastIndexOf('-'),c=CH.find(x=>x.id===k.slice(0,p)),i=+k.slice(p+1);document.getElementById(k).outerHTML=qHTML(c,c.qs[i],i);
+ const s=stats(c),sc=$('.chhead .score span');if(sc&&s.n){sc.textContent=scoreTxt(s);$('.chhead .bar i').style.width=s.ok/s.n*100+'%'}hero()}
+$('#chap').addEventListener('click',e=>{
+ const o=e.target.closest('.opt');
+ if(o){const k=o.dataset.k;if(S[k]!==undefined)return;S[k]=+o.dataset.j;save();refreshQ(k);return}
+ const sh=e.target.closest('[data-show]');
+ if(sh){S[sh.dataset.show]='r';save();refreshQ(sh.dataset.show);return}
+ const go=e.target.closest('[data-go]');
+ if(go){show(go.dataset.go,true);return}
+ const rs=e.target.closest('[data-reset]');
+ if(rs){const c=CH.find(x=>x.id===rs.dataset.reset);c.qs.forEach((q,i)=>delete S[key(c,i)]);save();show(c.id)}
+});
+$('#tiles').addEventListener('click',e=>{const t=e.target.closest('.tile');if(!t)return;if(t.dataset.c==='reset'){S={};save();show(cur);return}show(t.dataset.c,true)});
+addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(CH.some(c=>c.id===id)&&id!==cur)show(id)});
+show(location.hash.slice(1)||'ch1');
+
+}
+</script>
+</body>
+</html>
